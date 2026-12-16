@@ -1,0 +1,10 @@
+{
+  "name": "SOLA — Satrio & Dela",
+  "short_name": "SOLA",
+  "description": "Our Family, Our Journey",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f0",
+  "theme_color": "#f7f7f0",
+  "icons": [{"src":"assets/icons/sola.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
