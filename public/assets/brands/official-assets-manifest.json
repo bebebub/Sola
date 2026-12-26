@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-12-14T04:34:37.212Z",
+  "source": "idn-finlogos",
+  "source_version": "2.5.0",
+  "source_url": "https://github.com/hafidznoor/idn-finlogos",
+  "asset_license": "CC BY-NC 4.0 (non-commercial); individual trademarks belong to their respective owners.",
+  "attribution": "Logo artwork sourced from idn-finlogos by Hafidz Noor. https://github.com/hafidznoor/idn-finlogos",
+  "results": [
+    {
+      "slug": "bca",
+      "name": "BCA",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bca.svg"
+    },
+    {
+      "slug": "bni",
+      "name": "BNI",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bni.svg"
+    },
+    {
+      "slug": "bri",
+      "name": "BRI",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bri.svg"
+    },
+    {
+      "slug": "jago",
+      "name": "Bank Jago",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/jago.svg"
+    },
+    {
+      "slug": "mandiri",
+      "name": "Bank Mandiri",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/mandiri.svg"
+    },
+    {
+      "slug": "cimb-niaga",
+      "name": "CIMB Niaga",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/cimb-niaga.svg"
+    },
+    {
+      "slug": "superbank",
+      "name": "Superbank",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/superbank.svg"
+    },
+    {
+      "slug": "seabank",
+      "name": "SeaBank",
+      "group": "Bank",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/seabank.svg"
+    },
+    {
+      "slug": "shopee-pay",
+      "name": "ShopeePay",
+      "group": "E-Wallet",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/shopee-pay.svg"
+    },
+    {
+      "slug": "ovo",
+      "name": "OVO",
+      "group": "E-Wallet",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/ovo.svg"
+    },
+    {
+      "slug": "gopay",
+      "name": "GoPay",
+      "group": "E-Wallet",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/gopay.svg"
+    },
+    {
+      "slug": "dana",
+      "name": "DANA",
+      "group": "E-Wallet",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/dana.svg"
+    },
+    {
+      "slug": "tokopedia",
+      "name": "Tokopedia",
+      "group": "Marketplace",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/tokopedia.svg"
+    },
+    {
+      "slug": "shopee",
+      "name": "Shopee",
+      "group": "Marketplace",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/shopee.svg"
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "group": "Marketplace",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/tiktok-shop.svg"
+    },
+    {
+      "slug": "blibli",
+      "name": "Blibli",
+      "group": "Marketplace",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/blibli.svg"
+    },
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "group": "Daily",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/spotify.svg"
+    },
+    {
+      "slug": "netflix",
+      "name": "Netflix",
+      "group": "Daily",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/netflix.svg"
+    },
+    {
+      "slug": "vidio",
+      "name": "Vidio",
+      "group": "Daily",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/vidio.svg"
+    },
+    {
+      "slug": "kredivo",
+      "name": "Kredivo",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/kredivo.svg"
+    },
+    {
+      "slug": "indodana",
+      "name": "Indodana",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/indodana.svg"
+    },
+    {
+      "slug": "home-credit",
+      "name": "Home Credit",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/home-credit.svg"
+    },
+    {
+      "slug": "bca-finance",
+      "name": "BCA Finance",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bca-finance.svg"
+    },
+    {
+      "slug": "bri-finance",
+      "name": "BRI Finance",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bri-finance.svg"
+    },
+    {
+      "slug": "adira-finance",
+      "name": "Adira Finance",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/adira-finance.svg"
+    },
+    {
+      "slug": "akulaku",
+      "name": "Akulaku",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/akulaku.svg"
+    },
+    {
+      "slug": "gopaylater",
+      "name": "GoPay Later",
+      "group": "Cicilan",
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/gopaylater.svg"
+    }
+  ]
+}

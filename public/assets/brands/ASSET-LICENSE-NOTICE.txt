@@ -1,0 +1,4 @@
+Brand artwork source: idn-finlogos (https://github.com/hafidznoor/idn-finlogos)
+Pinned source version: 2.5.0
+SVG artwork license: CC BY-NC 4.0 (non-commercial use only).
+Trademark rights remain with the respective brand owners. Commercial use requires permission from each trademark owner. This notice is attribution, not a grant of commercial rights.

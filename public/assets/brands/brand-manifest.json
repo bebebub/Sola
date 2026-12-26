@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "source": "idn-finlogos",
+  "sourceUrl": "https://github.com/hafidznoor/idn-finlogos",
+  "entries": [
+    {
+      "providerId": "bca",
+      "name": "BCA",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/bca.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bca.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "bni",
+      "name": "BNI",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/bni.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bni.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "bri",
+      "name": "BRI",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/bri.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bri.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "jago",
+      "name": "Bank Jago",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/jago.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/jago.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "mandiri",
+      "name": "Bank Mandiri",
+      "aliases": [
+        "Bank Mandiri"
+      ],
+      "category": "bank",
+      "localPath": "/assets/brands/mandiri.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/mandiri.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "cimb-niaga",
+      "name": "CIMB Niaga",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/cimb-niaga.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/cimb-niaga.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "superbank",
+      "name": "Superbank",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/superbank.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/superbank.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "seabank",
+      "name": "SeaBank",
+      "aliases": [],
+      "category": "bank",
+      "localPath": "/assets/brands/seabank.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/seabank.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "shopee-pay",
+      "name": "ShopeePay",
+      "aliases": [
+        "Shopee Pay"
+      ],
+      "category": "ewallet",
+      "localPath": "/assets/brands/shopee-pay.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/shopee-pay.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "ovo",
+      "name": "OVO",
+      "aliases": [],
+      "category": "ewallet",
+      "localPath": "/assets/brands/ovo.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/ovo.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "gopay",
+      "name": "GoPay",
+      "aliases": [
+        "Gojek"
+      ],
+      "category": "ewallet",
+      "localPath": "/assets/brands/gopay.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/gopay.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "dana",
+      "name": "DANA",
+      "aliases": [],
+      "category": "ewallet",
+      "localPath": "/assets/brands/dana.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/dana.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "tokopedia",
+      "name": "Tokopedia",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": "/assets/brands/tokopedia.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/tokopedia.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "shopee",
+      "name": "Shopee",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": "/assets/brands/shopee.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/shopee.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "tiktok-shop",
+      "name": "TikTok Shop",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": "/assets/brands/tiktok-shop.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/tiktok-shop.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "blibli",
+      "name": "Blibli",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": "/assets/brands/blibli.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/blibli.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "spotify",
+      "name": "Spotify",
+      "aliases": [],
+      "category": "subscription",
+      "localPath": "/assets/brands/spotify.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/spotify.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "netflix",
+      "name": "Netflix",
+      "aliases": [],
+      "category": "subscription",
+      "localPath": "/assets/brands/netflix.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/netflix.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "vidio",
+      "name": "Vidio",
+      "aliases": [],
+      "category": "subscription",
+      "localPath": "/assets/brands/vidio.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/vidio.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "kredivo",
+      "name": "Kredivo",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/kredivo.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/kredivo.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "indodana",
+      "name": "Indodana",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/indodana.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/indodana.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "home-credit",
+      "name": "Home Credit",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/home-credit.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/home-credit.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "bca-finance",
+      "name": "BCA Finance",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/bca-finance.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bca-finance.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "bri-finance",
+      "name": "BRI Finance",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/bri-finance.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/bri-finance.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "adira-finance",
+      "name": "Adira Finance",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/adira-finance.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/adira-finance.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "akulaku",
+      "name": "Akulaku",
+      "aliases": [],
+      "category": "installment",
+      "localPath": "/assets/brands/akulaku.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/akulaku.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "gopaylater",
+      "name": "GoPay Later",
+      "aliases": [
+        "GoPay Later"
+      ],
+      "category": "installment",
+      "localPath": "/assets/brands/gopaylater.svg",
+      "sourceUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/gopaylater.svg",
+      "format": "svg",
+      "license": "CC BY-NC 4.0 artwork; trademarks remain with their owners",
+      "status": "available"
+    },
+    {
+      "providerId": "spaylater",
+      "name": "SPayLater",
+      "aliases": [],
+      "category": "installment",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "shopee-paylater",
+      "name": "Shopee PayLater",
+      "aliases": [],
+      "category": "installment",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "tiktok-paylater",
+      "name": "TikTok PayLater",
+      "aliases": [],
+      "category": "installment",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "chatgpt",
+      "name": "ChatGPT",
+      "aliases": [],
+      "category": "subscription",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "tiket-com",
+      "name": "tiket.com",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "traveloka",
+      "name": "Traveloka",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    },
+    {
+      "providerId": "agoda",
+      "name": "Agoda",
+      "aliases": [],
+      "category": "merchant",
+      "localPath": null,
+      "sourceUrl": null,
+      "format": null,
+      "license": "Not verified",
+      "status": "missing"
+    }
+  ]
+}

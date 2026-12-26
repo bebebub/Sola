@@ -1,0 +1,675 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#17233f;background:#f7f9ff;font-synthesis:none;--blue:#2A5CE6;--blue2:#5B83EB;--blue3:#8EAAF0;--ink:#17233f;--muted:#8490a8;--line:#e8edf7;--surface:#fff;--canvas:#f7f9ff;--soft:#edf2ff;--shadow:0 8px 28px rgba(30,61,125,.045)}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8eAAF055;outline-offset:2px}.app{min-height:100vh;background:var(--canvas);color:var(--ink);display:flex}.app.dark{--ink:#edf2ff;--muted:#9caac4;--line:#303d57;--surface:#202b40;--canvas:#151e30;--soft:#293a5d;--shadow:0 8px 28px #0002}
+.sidebar{width:252px;position:fixed;inset:0 auto 0 0;background:var(--surface);border-right:1px solid var(--line);padding:25px 17px 18px;display:flex;flex-direction:column;z-index:20}.brand-head{display:flex;align-items:center;gap:11px;padding:0 8px 26px}.logo-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,#2A5CE6,#5B83EB);color:white;display:grid;place-items:center;font:800 23px 'Plus Jakarta Sans';box-shadow:0 7px 16px #2a5ce633}.logo-word{font:800 24px 'Plus Jakarta Sans';letter-spacing:-1.4px}.logo-word span{color:var(--blue)}.brand-head small{display:block;font-size:8px;letter-spacing:1.4px;color:var(--muted);margin-top:1px}.close-side{display:none!important}.household{display:flex;align-items:center;gap:10px;padding:12px;background:var(--canvas);border:1px solid var(--line);border-radius:13px;margin-bottom:27px}.household b{font-size:12px}.household small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.household>svg{margin-left:auto;color:var(--muted)}.couple-avatars{display:flex;padding-left:3px}.couple-avatars span{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#dce7ff;color:#2A5CE6;font-size:9px;font-weight:800;border:2px solid var(--surface);margin-left:-4px}.couple-avatars span+span{background:#e8eaff;color:#6855b5}.nav-label{font-size:9px;letter-spacing:1.4px;font-weight:800;color:#a2adc1;padding:0 12px 10px}.sidebar nav{display:flex;flex-direction:column;gap:4px}.nav-item{border:0;background:transparent;color:var(--muted);display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;font-size:12px;font-weight:600;text-align:left;transition:.2s}.nav-item:hover{background:var(--canvas);color:var(--blue)}.nav-item.active{background:#edf2ff;color:var(--blue);font-weight:800}.dark .nav-item.active{background:#293a5d;color:#9db8ff}.nav-item i{margin-left:auto;color:#2A5CE6}.sidebar-bottom{margin-top:auto}.help-card{background:linear-gradient(140deg,#edf3ff,#f6f8ff);border:1px solid #e3ebff;border-radius:14px;padding:14px;margin:0 2px 15px}.dark .help-card{background:#243451;border-color:#34476b}.help-icon{width:30px;height:30px;border-radius:9px;background:#dce7ff;color:var(--blue);display:grid;place-items:center;margin-bottom:10px}.help-card b{font-size:11px}.help-card p{font-size:10px;line-height:1.55;color:var(--muted);margin:5px 0 0}
+.main{margin-left:252px;width:calc(100% - 252px);min-width:0}.topbar{height:76px;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 38px;position:sticky;top:0;z-index:10}.breadcrumb{font-size:11px;color:var(--muted)}.breadcrumb span{padding:0 8px;color:#c4ccda}.breadcrumb b{color:var(--ink)}.top-actions{display:flex;align-items:center;gap:13px}.icon-btn{width:36px;height:36px;border:1px solid var(--line);background:var(--surface);border-radius:11px;color:var(--muted);display:grid;place-items:center;position:relative}.icon-btn:hover{color:var(--blue);border-color:#c8d6ff}.notification i{position:absolute;width:6px;height:6px;border-radius:50%;background:#f18a75;right:8px;top:7px}.user-switch{display:flex;align-items:center;gap:9px;padding-left:14px;border-left:1px solid var(--line);cursor:pointer}.avatar{width:36px;height:36px;border-radius:50%;background:#e4ecff;color:var(--blue);display:grid;place-items:center;font-size:11px;font-weight:800;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover}.user-name b{display:block;font-size:11px}.user-name small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.user-switch>svg{color:var(--muted)}.menu-btn{display:none}.content{max-width:1440px;margin:auto;padding:31px 38px 50px}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:23px}.eyebrow,.overline{font-size:9px;letter-spacing:1.5px;font-weight:800;color:var(--muted)}h1,h2,h3,p{margin-top:0}.page-heading h1{font:800 25px 'Plus Jakarta Sans';letter-spacing:-.8px;margin:6px 0 5px}.page-heading h1 span{color:#f4bd55}.page-heading p,.panel-head p{font-size:11px;color:var(--muted);margin:0}.btn-primary{background:var(--blue);color:white;border:0;border-radius:10px;padding:11px 15px;display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;box-shadow:0 5px 12px #2a5ce622;transition:.2s}.btn-primary:hover{background:#204ecb;transform:translateY(-1px)}.btn-outline{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:9px 12px;display:inline-flex;align-items:center;gap:7px;font-size:10px;font-weight:700}.btn-outline:hover{border-color:var(--blue);color:var(--blue)}.balance-card{border-radius:19px;background:linear-gradient(112deg,#2A5CE6 0%,#4775e8 57%,#6e91ed 100%);color:white;padding:27px 30px;min-height:164px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;position:relative;box-shadow:0 13px 28px #2a5ce626}.balance-card:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff22;border-radius:50%;right:110px;top:-230px}.balance-copy{position:relative;z-index:1}.balance-copy .overline{color:#dce6ff}.balance-copy h2{font:800 32px 'Plus Jakarta Sans';letter-spacing:-1px;margin:10px 0 13px}.balance-foot{font-size:10px;color:#e5ecff;display:flex;align-items:center;gap:8px}.live-dot{width:6px;height:6px;background:#a8f1d0;border-radius:50%}.separator{width:1px;height:11px;background:#ffffff66;margin:0 4px}.balance-illustration{width:210px;height:120px;position:relative;margin-right:40px}.orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;transform:rotate(-24deg)}.orbit-one{width:210px;height:90px;top:14px;left:0}.orbit-two{width:150px;height:120px;top:0;left:30px}.float-chip{position:absolute;width:39px;height:39px;border-radius:13px;background:#ffffff22;backdrop-filter:blur(7px);display:grid;place-items:center;border:1px solid #ffffff3a}.chip-one{left:25px;top:40px}.chip-two{right:30px;top:9px}.chip-three{right:60px;bottom:0}
+.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:16px 0}.metric-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;box-shadow:var(--shadow);min-width:0}.metric-icon{width:33px;height:33px;border-radius:10px;display:grid;place-items:center;margin-bottom:13px}.metric-icon svg{width:17px}.metric-icon.blue{background:#eaf0ff;color:#2a5ce6}.metric-icon.rose{background:#fff0f0;color:#d86e7d}.metric-icon.lavender{background:#f0efff;color:#7165ca}.metric-icon.mint{background:#e9f8f2;color:#319c78}.metric-title{font-size:10px;color:var(--muted);margin-bottom:6px}.metric-value{font:800 17px 'Plus Jakarta Sans';letter-spacing:-.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metric-card small{font-size:9px;color:var(--muted);display:block;margin-top:6px}
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(245px,1fr);gap:14px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:var(--shadow);min-width:0}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.panel-head h3,.panel>h3{font:800 13px 'Plus Jakarta Sans';margin:0 0 5px}.select-small{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:7px 9px;font-size:9px}.chart-legend{display:flex;gap:15px;margin:20px 0 4px;font-size:9px;color:var(--muted)}.chart-legend span{display:flex;align-items:center;gap:6px}.legend-blue,.legend-light{width:7px;height:7px;border-radius:50%;background:#2a5ce6}.legend-light{background:#8eaaf0}.chart-wrap{height:170px;width:100%}.chart-caption{font-size:9px;color:var(--muted);text-align:right}.budget-ring{width:140px;height:140px;border-radius:50%;margin:23px auto 18px;background:conic-gradient(#2a5ce6 0 72%,#eaf0ff 72% 100%);display:grid;place-items:center;position:relative}.budget-ring:after{content:"";position:absolute;inset:11px;background:var(--surface);border-radius:50%}.ring-inner{z-index:1;text-align:center}.ring-inner b{display:block;font:800 27px 'Plus Jakarta Sans'}.ring-inner small{font-size:9px;color:var(--muted)}.budget-numbers{display:flex;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid var(--line)}.budget-numbers div span,.budget-numbers div b{display:block;font-size:9px;color:var(--muted)}.budget-numbers div b{font-size:11px;color:var(--ink);margin-top:5px}.text-link{border:0;background:none;color:var(--blue);font-size:10px;font-weight:800;display:inline-flex;align-items:center;gap:5px;padding:0}.budget-panel>.text-link{margin-top:18px}.more-btn{border:0;background:none;color:var(--muted)}.lower-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);gap:14px;margin-top:14px}.transaction-list{margin-top:12px}.transaction-row{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}.transaction-row:last-child{border-bottom:0}.transaction-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex-shrink:0}.transaction-icon svg{width:17px}.transaction-icon.income{background:#eaf0ff;color:#2a5ce6}.transaction-icon.expense{background:#fff0f0;color:#d86e7d}.transaction-info{flex:1;min-width:0}.transaction-info b{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.transaction-info small,.transaction-value small{display:block;color:var(--muted);font-size:9px;margin-top:4px}.transaction-value{text-align:right;white-space:nowrap}.transaction-value b{font-size:10px}.positive{color:#258c70}.negative{color:#d96b78}.merchant-tag{display:flex;align-items:center;gap:4px;font-size:9px;color:var(--muted)}.brand-logo{width:29px;height:29px;border:1px solid var(--line);border-radius:9px;background:white;display:inline-grid;place-items:center;overflow:hidden;flex-shrink:0;color:#52617a;font-size:9px;font-weight:800}.brand-logo img{width:19px;height:19px;object-fit:contain}.goal-mini{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}.goal-mini>span{width:38px;height:38px;border-radius:12px;background:#edf2ff;display:grid;place-items:center;font-size:19px}.goal-mini>div{flex:1;min-width:0}.goal-mini b{font-size:10px}.goal-mini small{font-size:9px;color:var(--muted)}.goal-mini>strong{font-size:10px;color:var(--blue)}.progress-track{height:6px;background:#edf1f9;border-radius:20px;overflow:hidden;margin:8px 0 5px}.progress-track i{height:100%;display:block;background:linear-gradient(90deg,#2a5ce6,#8eaaf0);border-radius:20px}
+.quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}.quick-actions button{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:15px;display:grid;grid-template-columns:38px 1fr;column-gap:10px;text-align:left;align-items:center}.quick-icon{grid-row:span 2;width:38px;height:38px;border-radius:11px;display:grid;place-items:center}.quick-icon.income{background:#eaf0ff;color:#2a5ce6}.quick-icon.expense{background:#fff0f0;color:#d96b78}.quick-actions b{font-size:11px}.quick-actions small{font-size:9px;color:var(--muted);margin-top:4px}.filter-row{display:flex;align-items:center;justify-content:space-between;gap:14px}.searchbox{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--muted);flex:1;max-width:390px}.searchbox input{border:0;outline:0;background:transparent;color:var(--ink);width:100%;font-size:10px}.segmented{display:flex;background:var(--canvas);padding:3px;border-radius:9px}.segmented button{border:0;background:transparent;padding:7px 10px;border-radius:7px;font-size:9px;color:var(--muted)}.segmented button.chosen{background:var(--surface);color:var(--blue);box-shadow:0 2px 7px #17233f0c;font-weight:800}
+.wallet-grid,.goal-grid,.installment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:15px}.wallet-card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:var(--shadow)}.wallet-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.owner-pill,.count-pill{font-size:9px;color:var(--muted);background:var(--canvas);border-radius:30px;padding:6px 9px}.wallet-card>small{font-size:9px;color:var(--muted);display:block;margin-top:17px}.wallet-card h3{font-size:14px;margin:5px 0}.wallet-card>b{font:800 19px 'Plus Jakarta Sans'}.wallet-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:15px;padding-top:10px;color:var(--muted);font-size:9px}.wallet-bottom button{border:0;background:none;color:var(--muted)}.budget-detail{max-width:850px}.big-progress{height:11px;background:#edf1f9;border-radius:20px;margin:22px 0 12px;overflow:hidden}.big-progress span{display:block;height:100%;background:linear-gradient(90deg,#2a5ce6,#8eaaf0);border-radius:20px}.category-budget{margin-top:24px}.category-budget>div:first-child{display:flex;justify-content:space-between;font-size:10px}.category-budget span{color:var(--muted)}.category-budget .progress-track{height:8px}.installment{padding:19px}.installment h3{font-size:14px;margin:17px 0 7px}.installment-amount{font:800 22px 'Plus Jakarta Sans'}.installment p{font-size:10px;color:var(--muted);margin:8px 0 15px}.status-warn{background:#fff4e4;color:#b87920;border-radius:20px;padding:6px 9px;font-size:9px}.calendar-panel{max-width:700px}.calendar-top{display:flex;justify-content:center;align-items:center;gap:25px}.calendar-top h3{font-size:14px}.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:20px}.calendar-grid> b{text-align:center;color:var(--muted);font-size:10px;padding:9px}.calendar-grid button{aspect-ratio:1;border:0;background:var(--canvas);border-radius:10px;color:var(--ink);position:relative;font-size:11px}.calendar-grid button.selected{background:var(--blue);color:white}.calendar-grid button.empty{background:transparent}.calendar-grid button i{position:absolute;bottom:6px;left:calc(50% - 3px);width:5px;height:5px;border-radius:50%;background:#2a5ce6}.calendar-grid button.selected i{background:white}.calendar-legend{display:flex;gap:18px;margin-top:20px;font-size:9px;color:var(--muted)}.calendar-legend span{display:flex;align-items:center;gap:6px}.calendar-legend i{width:7px;height:7px;border-radius:50%}.income-dot{background:#2a5ce6}.expense-dot{background:#e17b85}.installment-dot{background:#e5a23d}.selected-day{border-top:1px solid var(--line);margin-top:18px;padding-top:15px}.selected-day b{font-size:11px}.selected-day p{font-size:10px;color:var(--muted);margin:6px 0 0}
+.savings-banner{background:linear-gradient(110deg,#eaf0ff,#f3f6ff);border:1px solid #e1eaff;border-radius:16px;padding:22px 25px;display:flex;justify-content:space-between;align-items:center}.dark .savings-banner{background:#243451;border-color:#34476b}.savings-banner h2{font:800 27px 'Plus Jakarta Sans';margin:9px 0}.savings-banner p{font-size:10px;color:var(--muted);margin:0}.savings-emoji{font-size:43px}.goal-card{border:1px solid var(--line);background:var(--surface);border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}.goal-art{height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#eaf0ff,#f5f7ff);font-size:54px}.goal-photo{width:100%;height:125px;object-fit:cover}.goal-content{padding:15px}.goal-name{display:flex;justify-content:space-between;align-items:center}.goal-name h3{font-size:13px;margin:0}.goal-name span{font-size:10px;color:var(--blue);font-weight:800}.goal-money{display:flex;justify-content:space-between;gap:6px;font-size:10px}.goal-money span{color:var(--muted)}.goal-actions{margin-top:14px}.activity-row{display:flex;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}.activity-row:last-child{border:0}.activity-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:#edf2ff;color:#2a5ce6}.activity-icon svg{width:17px}.activity-icon.expense{background:#fff0f0;color:#d96b78}.activity-icon.goal{background:#f0efff;color:#7165ca}.activity-copy{flex:1}.activity-copy b{display:block;font-size:10px}.activity-copy b span{font-weight:500}.activity-copy small{display:block;font-size:9px;color:var(--muted);margin-top:5px}.activity-row>strong{font-size:10px;white-space:nowrap}.subtext{font-size:10px;color:var(--muted)}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:950px}.profile-editor{display:flex;align-items:center;gap:14px;margin:18px 0}.avatar.big{width:58px;height:58px;font-size:16px}.profile-editor b{font-size:12px}.field-label{display:block;font-size:10px;font-weight:700;margin-bottom:7px}.field{width:100%;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);padding:10px 11px;font-size:11px}.mt-3{margin-top:12px}.theme-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.theme-choice{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:var(--ink)}.theme-choice svg{color:var(--blue)}.theme-choice b{font-size:10px}.theme-choice small{font-size:9px;color:var(--muted)}.theme-choice.selected{border-color:var(--blue);background:#f3f6ff}.dark .theme-choice.selected{background:#293a5d}.form-field{display:block;margin-top:14px}.form-field>span{display:block;font-size:10px;font-weight:700;margin-bottom:7px}.modal-backdrop{position:fixed;inset:0;background:#101a2d88;z-index:50;display:grid;place-items:center;padding:18px}.modal-card{background:var(--surface);color:var(--ink);border-radius:17px;padding:22px;width:min(440px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #101a2d44}.modal-head{display:flex;justify-content:space-between;align-items:flex-start}.modal-head h2{font:800 17px 'Plus Jakarta Sans';margin:0 0 5px}.modal-head p{font-size:10px;color:var(--muted);margin:0}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:22px;padding-top:15px;border-top:1px solid var(--line)}.toast{position:fixed;z-index:100;bottom:25px;left:50%;transform:translateX(-50%);background:#17233f;color:white;border-radius:10px;padding:12px 16px;display:flex;align-items:center;gap:9px;font-size:11px;box-shadow:0 8px 25px #0003;animation:rise .25s ease}.toast svg{color:#8ee0b7}@keyframes rise{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}.scrim{display:none}
+@media(max-width:1100px){.sidebar{width:220px}.main{margin-left:220px;width:calc(100% - 220px)}.content{padding:27px 25px}.topbar{padding:0 25px}.metric-grid{grid-template-columns:repeat(2,1fr)}.wallet-grid,.goal-grid,.installment-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.sidebar{transform:translateX(-100%);transition:.25s;width:270px;box-shadow:12px 0 35px #14213b20}.sidebar.show{transform:translateX(0)}.close-side{display:grid!important;margin-left:auto}.scrim{display:block;position:fixed;inset:0;background:#101a2d66;z-index:19}.main{margin-left:0;width:100%}.topbar{height:63px;padding:0 15px}.menu-btn{display:grid}.breadcrumb{margin-right:auto;margin-left:10px}.content{padding:22px 15px 35px}.user-name{display:none}.user-switch{padding-left:9px}.top-actions{gap:7px}.page-heading{align-items:flex-start}.page-heading h1{font-size:21px}.page-heading .btn-primary{font-size:0;padding:10px}.page-heading .btn-primary svg{width:18px}.balance-card{padding:21px;min-height:145px}.balance-copy h2{font-size:26px}.balance-illustration{width:100px;margin:0}.orbit-one{width:115px}.orbit-two{width:95px;left:5px}.chip-one{left:0}.chip-two{right:0}.chip-three{right:15px}.metric-grid{gap:9px}.metric-card{padding:12px}.metric-value{font-size:14px}.dashboard-grid,.lower-grid{grid-template-columns:1fr}.chart-wrap{height:155px}.budget-ring{width:120px;height:120px}.wallet-grid,.goal-grid,.installment-grid{grid-template-columns:1fr 1fr}.settings-grid{grid-template-columns:1fr}.filter-row{align-items:flex-start;flex-direction:column}.searchbox{max-width:none;width:100%}.segmented{width:100%}.segmented button{flex:1}.merchant-tag{display:none}}
+@media(max-width:430px){.wallet-grid,.goal-grid,.installment-grid{grid-template-columns:1fr}.balance-foot{font-size:8px}.balance-illustration{display:none}.quick-actions{gap:8px}.quick-actions button{padding:11px;grid-template-columns:31px 1fr}.quick-icon{width:31px;height:31px}.panel{padding:14px}.transaction-row{gap:8px}.transaction-value b{font-size:9px}.calendar-grid{gap:3px}.calendar-grid button{border-radius:7px}.theme-options{grid-template-columns:1fr 1fr}}
+
+
+/* SOLA identity refresh — airy sky palette, editorial hierarchy, tactile details */
+:root{--blue:#2A5CE6;--blue2:#5B83EB;--blue3:#8EAAF0;--canvas:#f5f8ff;--surface:#fff;--ink:#15264b;--muted:#7d8cab;--line:#e5ecfa;--soft:#edf3ff;--shadow:0 12px 34px rgba(37,78,164,.065)}
+body{background:var(--canvas)}.app{background:radial-gradient(ellipse at 84% 3%,rgba(142,170,240,.13),transparent 28%),var(--canvas)}
+.sidebar{background:rgba(255,255,255,.91);backdrop-filter:blur(18px);border-right-color:#e8eefb}.brand-head{padding-bottom:30px}.logo-mark{border-radius:15px 15px 15px 5px;box-shadow:0 9px 22px #2a5ce633}.logo-word{letter-spacing:-1.8px;font-size:26px}
+.household{background:linear-gradient(120deg,#f1f5ff,#fbfcff);border-color:#e5edff;border-radius:16px}.nav-item{border-radius:11px;transition:background .2s,transform .2s,color .2s}.nav-item:hover{transform:translateX(3px)}.nav-item.active{background:linear-gradient(100deg,#eaf0ff,#f5f8ff);box-shadow:inset 3px 0 #2A5CE6}
+.help-card{background:linear-gradient(145deg,#eaf1ff,#f7f9ff 72%);border-color:#e3ebff;border-radius:17px}.topbar{background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-bottom-color:#e9effb}
+.content{padding-top:34px}.page-heading{margin-bottom:25px}.page-heading h1{font-size:29px;letter-spacing:-1.25px}.page-heading h1 span{display:inline-block;transform:rotate(12deg);color:#5B83EB}.eyebrow{color:#6684c8;letter-spacing:1.8px}
+.btn-primary{border-radius:12px;padding:12px 17px;background:linear-gradient(115deg,#2A5CE6,#4778ec);box-shadow:0 8px 18px #2a5ce62b}.btn-primary:hover{box-shadow:0 11px 24px #2a5ce638;transform:translateY(-2px)}
+.balance-card{min-height:184px;border-radius:23px;padding:30px 34px;background:radial-gradient(circle at 83% 20%,#ffffff22 0 2px,transparent 3px),radial-gradient(circle at 88% 66%,#ffffff20 0 2px,transparent 3px),linear-gradient(112deg,#2454dc 0%,#2A5CE6 48%,#6b91ef 100%);box-shadow:0 18px 38px #2a5ce629}
+.balance-card:before{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff25;border-radius:50%;right:-25px;bottom:-180px}.balance-card:after{width:420px;height:420px;right:80px;top:-310px;border-color:#ffffff24}.balance-copy h2{font-size:36px;letter-spacing:-1.5px}.balance-illustration{transform:rotate(-8deg) scale(1.05)}
+.float-chip{border-radius:15px;box-shadow:0 8px 20px #152f7c22;animation:solaFloat 5s ease-in-out infinite}.chip-two{animation-delay:-1.7s}.chip-three{animation-delay:-3s}
+@keyframes solaFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.metric-grid{gap:14px;margin:18px 0}.metric-card{border-radius:17px;padding:17px 18px;border-color:#e8eef9;box-shadow:0 7px 22px rgba(37,78,164,.035);transition:transform .22s,box-shadow .22s}.metric-card:hover,.wallet-card:hover,.goal-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(37,78,164,.09)}.metric-icon{border-radius:13px}.metric-value{letter-spacing:-.6px}
+.panel{border-radius:19px;border-color:#e8eef9;box-shadow:0 8px 26px rgba(37,78,164,.045);padding:20px}.panel-head h3,.panel>h3{font-size:14px;letter-spacing:-.25px}.dashboard-grid{gap:16px}.chart-panel,.budget-panel{min-height:285px}.chart-wrap{height:180px}
+.lower-grid.dashboard-lower{grid-template-columns:minmax(0,1.35fr) minmax(220px,.82fr) minmax(255px,1fr);gap:15px;margin-top:16px;align-items:stretch}.dashboard-lower>.panel{min-width:0}.dashboard-lower .panel-head{align-items:flex-start}.dashboard-lower .panel-head h3{margin-top:5px}.recent-panel .transaction-row{padding:13px 0}.goals-panel .goal-mini{padding:13px 0}.subtle-icon{width:31px;height:31px}
+.calendar-panel{max-width:none}.calendar-heading{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.calendar-heading h3{font:800 14px 'Plus Jakarta Sans';margin:5px 0 4px;letter-spacing:-.3px}.calendar-heading p{font-size:10px;color:var(--muted);margin:0}.calendar-nav{display:flex;gap:5px}.calendar-nav .icon-btn{width:29px;height:29px;border-radius:9px}.calendar-month-label{font-size:11px;font-weight:800;text-transform:capitalize;margin:20px 0 4px;color:var(--ink)}
+.calendar-grid{gap:4px;margin-top:6px}.calendar-grid>b{font-size:9px;padding:7px 0}.calendar-grid button{aspect-ratio:1;border-radius:9px;background:transparent;font-size:10px;transition:background .18s,transform .18s}.calendar-grid button:hover{background:#edf3ff;transform:scale(1.06)}.calendar-grid button.selected{background:#2A5CE6;color:#fff;box-shadow:0 5px 12px #2a5ce633}.calendar-grid button.today:not(.selected){outline:1px solid #8EAAF0;color:#2A5CE6;font-weight:800}.calendar-blank{aspect-ratio:1}
+.calendar-dots{position:absolute;bottom:4px;left:0;right:0;display:flex;justify-content:center;gap:2px}.calendar-dots em{width:4px;height:4px;border-radius:50%}.calendar-legend{gap:11px;margin-top:15px;font-size:8px}.calendar-legend span{gap:4px}.calendar-legend i{width:6px;height:6px}.selected-day{margin-top:13px;padding-top:12px}.selected-day>b{font-size:10px;text-transform:capitalize}.selected-day p{font-size:9px;line-height:1.5}.calendar-events{display:grid;gap:8px;margin-top:9px}.calendar-events>div{display:grid;grid-template-columns:17px minmax(0,1fr);gap:4px 6px;align-items:center;font-size:9px}.calendar-events strong{grid-column:2;font-size:9px}.event-income,.event-expense{width:16px;height:16px;border-radius:6px;display:grid;place-items:center;font-weight:800}.event-income{background:#e9f1ff;color:#2A5CE6}.event-expense{background:#fff0f0;color:#d96b78}
+.goal-card,.wallet-card{border-radius:18px;transition:transform .22s,box-shadow .22s}.transaction-row{transition:background .18s}.transaction-row:hover{background:linear-gradient(90deg,#f7f9ff,transparent);border-radius:10px}.quick-actions button{border-radius:15px;transition:transform .2s,border-color .2s}.quick-actions button:hover{transform:translateY(-3px);border-color:#cbd9ff}.modal-card{border-radius:22px}.toast{border-radius:14px;box-shadow:0 12px 35px #101a2d33}
+.dark .sidebar,.dark .topbar{background:rgba(32,43,64,.92)}.dark .household,.dark .help-card{background:#243451;border-color:#34476b}.dark .nav-item.active{background:#293a5d;box-shadow:inset 3px 0 #8EAAF0}.dark .calendar-grid button:hover{background:#293a5d}.dark .calendar-grid button.today:not(.selected){color:#a9c0ff}.dark .transaction-row:hover{background:#263650}
+@media(max-width:1200px){.lower-grid.dashboard-lower{grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr)}.dashboard-calendar{grid-column:1/-1}.dashboard-calendar .calendar-grid{max-width:520px}.dashboard-calendar .calendar-events>div{grid-template-columns:17px minmax(0,1fr) auto}.dashboard-calendar .calendar-events strong{grid-column:auto}}
+@media(max-width:760px){.content{padding-top:24px}.page-heading h1{font-size:24px}.balance-card{min-height:158px;padding:23px}.balance-copy h2{font-size:29px}.lower-grid.dashboard-lower{grid-template-columns:1fr}.dashboard-calendar{grid-column:auto}.dashboard-calendar .calendar-grid{max-width:none}.calendar-grid{gap:5px}.calendar-grid button{font-size:11px}.calendar-legend{font-size:9px}}
+@media(max-width:430px){.page-heading h1{font-size:22px}.balance-card{border-radius:19px}.metric-card{border-radius:14px}.panel{border-radius:16px}}
+
+
+/* SOLA Adventure — playful finance journeys */
+.adventure-section{margin:22px 0 20px}
+.adventure-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:0 0 13px}
+.adventure-heading h2{display:flex;align-items:center;gap:8px;font-size:19px;letter-spacing:-.65px;margin:5px 0}
+.adventure-heading h2 svg{color:#e7a43c}
+.adventure-heading p{margin:0;color:var(--muted);font-size:12px}
+.adventure-level{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border-radius:999px;background:#edf3ff;color:#416bd0;font-size:10px;font-weight:800;white-space:nowrap}
+.adventure-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.adventure-card{position:relative;display:flex;flex-direction:column;text-align:left;min-width:0;width:100%;overflow:hidden;padding:16px 15px 13px;border:1px solid var(--line);border-radius:19px;background:var(--surface);color:var(--ink);box-shadow:0 7px 24px rgba(37,78,164,.045);cursor:pointer;transition:transform .22s,box-shadow .22s,border-color .22s}
+.adventure-card:hover{transform:translateY(-4px);box-shadow:0 15px 30px rgba(37,78,164,.1);border-color:#c9d8ff}
+.adventure-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-height:66px}
+.adventure-kicker{font-size:8px;font-weight:900;letter-spacing:1.3px;color:var(--muted)}
+.adventure-card-top h3{font-size:18px;letter-spacing:-.6px;margin:4px 0 3px}
+.adventure-card-top p{font-size:10px;color:var(--muted);margin:0}
+.mood-pill{padding:6px 8px;border-radius:999px;font-size:8px;font-weight:800;white-space:nowrap;background:#edf3ff;color:#426bd1}
+.mood-pill.worried{background:#fff4e7;color:#bd7b25}.mood-pill.happy{background:#e8f8f0;color:#18875f}
+.adventure-scene{position:relative;height:138px;margin:10px -4px 8px;overflow:hidden;border-radius:13px;background:linear-gradient(180deg,#e8f1ff 0%,#f7faff 66%,#eff7ed 100%)}
+.adventure-card.mint .adventure-scene{background:linear-gradient(180deg,#e7f7f0,#f7fcf8 70%,#e8f5e9)}
+.adventure-card.amber .adventure-scene{background:linear-gradient(180deg,#fff4e3,#fffaf1 70%,#f3f2df)}
+.scene-cloud{position:absolute;height:12px;width:38px;border-radius:20px;background:#fff;opacity:.85;top:20px}
+.scene-cloud:before,.scene-cloud:after{content:"";position:absolute;bottom:0;background:inherit;border-radius:50%}
+.scene-cloud:before{width:17px;height:17px;left:7px}.scene-cloud:after{width:13px;height:13px;right:5px}
+.cloud-a{left:18%}.cloud-b{right:16%;top:34px;transform:scale(.75)}
+.scene-hill{position:absolute;bottom:-31px;left:-10%;width:120%;height:76px;border-radius:50% 50% 0 0;background:#d8edda}
+.adventure-card.mint .scene-hill{background:#ccebd9}.adventure-card.amber .scene-hill{background:#f0e5c8}
+.trail-line{position:absolute;left:12%;right:12%;top:82px;height:5px;border-radius:9px;background:#c9d7f1;z-index:2}
+.trail-line i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#2A5CE6,#8EAAF0);transition:width .6s}
+.adventure-card.mint .trail-line i{background:linear-gradient(90deg,#37b887,#8bd7b2)}
+.adventure-card.amber .trail-line i{background:linear-gradient(90deg,#e9a23b,#f4cb78)}
+.trail-start,.trail-finish{position:absolute;top:69px;font-size:7px;font-weight:900;letter-spacing:.5px;color:#6078a9;z-index:3}
+.trail-start{left:5%}.trail-finish{right:4%}
+.checkpoint-row{position:absolute;left:11%;right:11%;top:75px;display:flex;justify-content:space-between;z-index:4}
+.checkpoint-row span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:6px;color:#8795b0;font-weight:800}
+.checkpoint-row i{width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#bdcce7;box-shadow:0 0 0 1px #bdcce7}
+.checkpoint-row .passed i{background:#2A5CE6;box-shadow:0 0 0 1px #2A5CE6}
+.adventure-card.mint .checkpoint-row .passed i{background:#27ad7e;box-shadow:0 0 0 1px #27ad7e}
+.adventure-card.amber .checkpoint-row .passed i{background:#e5a03a;box-shadow:0 0 0 1px #e5a03a}
+.adventure-character{position:absolute;z-index:5;left:calc(12% + var(--char-x,0%));top:0;height:88px;width:auto;max-width:78px;object-fit:contain;filter:drop-shadow(0 4px 3px rgba(31,53,92,.13));transform:translateX(-50%);animation:adventureBob 2.4s ease-in-out infinite}
+.adventure-character.walking{animation:adventureWalk .52s ease-in-out infinite alternate}
+.character-shadow{position:absolute;z-index:4;left:12%;top:79px;width:35px;height:7px;background:#6d8e9e30;border-radius:50%;transform:translateX(-50%)}
+@keyframes adventureBob{0%,100%{margin-top:0}50%{margin-top:-4px}}
+@keyframes adventureWalk{from{margin-top:0;transform:translateX(-50%) rotate(-3deg)}to{margin-top:-3px;transform:translateX(-50%) rotate(3deg)}}
+.adventure-stats{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;padding:4px 1px 11px}
+.adventure-stats>div:first-child{display:flex;flex-direction:column;gap:3px}
+.adventure-stats small{font-size:9px;color:var(--muted)}
+.adventure-stats strong{font-size:24px;letter-spacing:-1px;color:#2A5CE6}
+.adventure-card.mint .adventure-stats strong{color:#219c72}.adventure-card.amber .adventure-stats strong{color:#c98727}
+.adventure-detail{display:flex;flex-direction:column;align-items:flex-end;gap:4px;min-width:0}
+.adventure-detail b{font-size:9px;text-align:right}.adventure-detail small{text-align:right}.adventure-detail .adventure-amount-detail{font-size:10px;font-weight:800;color:var(--ink);}
+.adventure-bottom{display:flex;align-items:center;justify-content:space-between;gap:6px;padding-top:10px;border-top:1px solid var(--line);font-size:8px;color:var(--muted)}
+.adventure-open{display:inline-flex;align-items:center;gap:3px;color:#2A5CE6;font-weight:800;white-space:nowrap}
+.dark .adventure-card{background:#202d45;border-color:#34435f;color:#edf3ff}
+.dark .adventure-scene{filter:saturate(.85) brightness(.88)}
+.dark .adventure-level{background:#293b60;color:#b8caff}
+.dark .adventure-bottom{border-color:#34435f}
+@media(max-width:1150px){.adventure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.adventure-card:last-child{grid-column:1/-1}.adventure-card:last-child .adventure-scene{height:145px}}
+@media(max-width:760px){.adventure-grid{grid-template-columns:1fr}.adventure-card:last-child{grid-column:auto}.adventure-heading{align-items:flex-start;flex-direction:column}.adventure-level{align-self:flex-start}.adventure-card{padding:15px}.adventure-scene{height:145px}}
+
+/* SOLA Adventure: horizontally browsable records, paired characters and status bubbles */
+.adventure-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.adventure-lane{min-width:0;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:12px;box-shadow:var(--shadow)}
+.lane-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+.lane-head h3{font:800 15px 'Plus Jakarta Sans';margin:4px 0 2px}
+.lane-head h3 small{font-size:9px;color:var(--muted);background:var(--canvas);padding:3px 6px;border-radius:20px}
+.lane-head p{font-size:9px;color:var(--muted);margin:0}
+.lane-controls{display:flex;align-items:center;gap:5px;flex-shrink:0}
+.lane-controls button{width:27px;height:27px;border:1px solid var(--line);background:var(--surface);border-radius:8px;color:var(--ink);display:grid;place-items:center}
+.lane-controls span{font-size:9px;color:var(--muted);font-weight:700}
+.adventure-lane .adventure-card{padding:9px;border:0;box-shadow:none;background:transparent}
+.adventure-lane .adventure-card:hover{transform:none;box-shadow:none}
+.adventure-lane .adventure-card-top{min-height:38px;align-items:center}
+.adventure-lane .adventure-card-top h4{font-size:11px;margin:0 0 3px;font-weight:800}
+.adventure-lane .adventure-card-top p{font-size:8px}
+.adventure-percent{font:800 22px 'Plus Jakarta Sans';color:#2A5CE6;white-space:nowrap}
+.adventure-lane.mint .adventure-percent{color:#219c72}
+.adventure-lane.amber .adventure-percent{color:#c98727}
+.adventure-scene{height:150px!important;margin:8px 0!important;border-radius:13px}
+.adventure-lane .trail-line{top:91px}
+.adventure-lane .trail-start,.adventure-lane .trail-finish{top:77px}
+.adventure-lane .checkpoint-row{top:84px}
+.paired-character{position:absolute;z-index:5;top:5px;width:112px;height:88px;transform:translateX(-50%);transition:left 1.2s cubic-bezier(.22,.8,.3,1)}
+.paired-character img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 3px rgba(31,53,92,.15))}
+.paired-character.traveling{animation:pairedTravelBob .22s ease-in-out infinite alternate}
+.paired-character.arrived{animation:pairedIdle .7s ease-out 1}
+@keyframes pairedTravelBob{from{transform:translate(-50%,2px) rotate(-2deg)}to{transform:translate(-50%,-2px) rotate(2deg)}}
+@keyframes pairedIdle{0%{transform:translate(-50%,-5px)}100%{transform:translate(-50%,0)}}
+.adventure-bubble{display:flex;align-items:flex-start;gap:7px;padding:9px 10px;border-radius:11px;margin:0 0 8px;font-size:9px;line-height:1.4;font-weight:650}
+.adventure-bubble p{margin:0}
+.adventure-bubble.positive{background:#eaf2ff;color:#2853a5}
+.adventure-bubble.warning{background:#fff5df;color:#8d5d13}
+.adventure-bubble.danger{background:#fff0f0;color:#a63c46}
+.adventure-bubble.success{background:#e9f8f0;color:#176b4a}
+.adventure-lane .adventure-stats{padding:3px 1px 8px}
+.adventure-lane .adventure-stats strong{font-size:18px}
+.brand-logo{width:32px;height:32px;border-radius:10px}
+.brand-logo img{width:26px;height:26px;object-fit:contain}
+.transaction-icon .brand-logo{width:27px;height:27px;border:0;background:transparent}
+.transaction-icon .brand-logo img{width:24px;height:24px}
+.installment .btn-outline:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:1150px){.adventure-groups{grid-template-columns:repeat(2,minmax(0,1fr))}.adventure-lane:last-child{grid-column:1/-1}}
+@media(max-width:760px){.adventure-groups{grid-template-columns:1fr}.adventure-lane:last-child{grid-column:auto}.paired-character{width:124px;height:96px}.adventure-scene{height:158px!important}}
+@media(prefers-reduced-motion:reduce){.paired-character.traveling{animation:none}.paired-character{transition:none}}
+
+
+/* SOLA Adventure v0.5 — richer scenery, illustrated markers and larger mobile play cards */
+.adventure-lane .adventure-card{
+  display:flex; flex-direction:column; width:100%; min-width:0;
+  padding:12px 11px 11px; border:0; background:transparent;
+  text-align:left; color:var(--ink); cursor:pointer;
+}
+.adventure-lane .adventure-card-top{min-height:54px;align-items:flex-start}
+.adventure-lane .adventure-card-top h4{font-size:14px;margin:3px 0 4px;font-weight:850}
+.adventure-lane .adventure-card-top p{font-size:10px;line-height:1.35}
+.adventure-percent{font-size:27px!important}
+.adventure-scene{
+  position:relative; height:190px!important; margin:8px 0 10px!important;
+  overflow:hidden; border-radius:16px; background-size:cover; background-position:center;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);
+}
+.adventure-scene .scene-overlay{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 48%,rgba(255,255,255,.08) 100%);
+  pointer-events:none;
+}
+.trail-line{left:12%!important;right:12%!important;top:127px!important;height:7px!important;z-index:3!important;background:rgba(255,255,255,.9)!important;box-shadow:0 2px 5px rgba(42,73,121,.18)}
+.trail-line i{height:100%;width:0;border-radius:9px;transition:width 1.45s cubic-bezier(.18,.72,.2,1)!important}
+.trail-start,.trail-finish{top:64px!important;z-index:5!important;width:68px;height:65px}
+.trail-start{left:0!important}.trail-finish{right:0!important;width:45px}
+.trail-start img,.trail-finish img{display:block;width:100%;height:100%;object-fit:contain}
+.checkpoint-row{left:12%!important;right:12%!important;top:116px!important;z-index:6!important;align-items:flex-start}
+.checkpoint-row span{gap:1px!important;min-width:22px}
+.checkpoint-row span img{width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(35,56,92,.15))}
+.checkpoint-row span small{font-size:8px;line-height:1.1;color:#43536d;text-shadow:0 1px 2px #fff;font-weight:900}
+.paired-character{
+  position:absolute;z-index:7;top:12px;width:150px;height:116px;
+  transform:translateX(-50%);transition:left 1.45s cubic-bezier(.18,.72,.2,1);
+  pointer-events:none;
+}
+.paired-character img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 4px rgba(31,53,92,.2))}
+.paired-character.traveling{animation:pairedTravelBob .19s ease-in-out infinite alternate}
+.paired-character.arrived{animation:pairedIdle .45s ease-out 1}
+@keyframes pairedTravelBob{from{transform:translate(-50%,2px) rotate(-2deg)}to{transform:translate(-50%,-2px) rotate(2deg)}}
+@keyframes pairedIdle{0%{transform:translate(-50%,-4px)}100%{transform:translate(-50%,0)}}
+.adventure-bubble{font-size:10px!important;line-height:1.45!important;padding:10px 12px!important;border-radius:12px!important}
+.adventure-stats{padding:5px 1px 10px!important}
+.adventure-stats small{font-size:10px!important}
+.adventure-stats strong{font-size:26px!important}
+.adventure-detail b{font-size:10px!important}
+.adventure-detail small{font-size:9px!important}
+.adventure-detail .adventure-amount-detail{font-size:10px!important}
+.adventure-bottom{font-size:9px!important;padding-top:10px!important}
+.brand-logo{flex:0 0 auto;display:inline-grid;place-items:center;background:#fff;border:1px solid #e7edf7;border-radius:11px;overflow:hidden}
+.brand-logo img{display:block;width:100%;height:100%;padding:4px;object-fit:contain}
+.brand-logo>span{font-size:10px;font-weight:900;letter-spacing:-.3px;color:#2A5CE6}
+.transaction-icon .brand-logo{width:30px;height:30px}
+.wallet-card .brand-logo,.installment .brand-logo{width:42px;height:42px}
+.budget-detail .brand-logo{width:38px;height:38px}
+@media(max-width:760px){
+  .adventure-groups{grid-template-columns:minmax(0,1fr)!important;gap:15px!important}
+  .adventure-lane{padding:14px!important;border-radius:20px!important}
+  .lane-head{margin-bottom:10px!important}
+  .lane-head h3{font-size:18px!important}
+  .lane-head p{font-size:11px!important}
+  .lane-controls button{width:34px!important;height:34px!important}
+  .lane-controls span{font-size:11px!important}
+  .adventure-lane .adventure-card{padding:8px 2px 3px!important}
+  .adventure-lane .adventure-card-top{min-height:58px!important}
+  .adventure-lane .adventure-card-top h4{font-size:16px!important}
+  .adventure-lane .adventure-card-top p{font-size:11px!important}
+  .adventure-percent{font-size:31px!important}
+  .adventure-scene{height:240px!important;margin:10px 0 12px!important;border-radius:17px!important}
+  .trail-line{top:164px!important;height:8px!important}
+  .trail-start{top:91px!important;width:82px!important;height:76px!important}
+  .trail-finish{top:89px!important;width:55px!important;height:76px!important}
+  .checkpoint-row{top:151px!important}
+  .checkpoint-row span img{width:29px!important;height:29px!important}
+  .checkpoint-row span small{font-size:9px!important}
+  .paired-character{top:27px!important;width:185px!important;height:145px!important}
+  .adventure-bubble{font-size:12px!important;padding:12px 13px!important;margin-bottom:10px!important}
+  .adventure-stats{padding:5px 2px 12px!important}
+  .adventure-stats small{font-size:11px!important}
+  .adventure-stats strong{font-size:30px!important}
+  .adventure-detail b{font-size:11px!important}
+  .adventure-detail small{font-size:10px!important}
+  .adventure-bottom{font-size:10px!important}
+}
+@media(max-width:390px){
+  .adventure-scene{height:220px!important}
+  .trail-line{top:151px!important}
+  .trail-start{top:82px!important;width:74px!important;height:70px!important}
+  .trail-finish{top:80px!important;width:49px!important;height:70px!important}
+  .checkpoint-row{top:138px!important}
+  .paired-character{top:23px!important;width:165px!important;height:132px!important}
+  .checkpoint-row span img{width:26px!important;height:26px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .paired-character.traveling{animation:none}
+ .paired-character{transition:none}
+ .trail-line i{transition:none!important}
+}
+
+
+/* SOLA UX refinement v0.6 */
+.sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c7d6f3 transparent}
+.sidebar nav{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 2px 10px;scrollbar-width:thin}
+.sidebar-bottom{flex:0 0 auto;margin-top:auto;padding-top:10px}
+.couple-avatars{align-items:center}
+.couple-avatars img{width:34px;height:34px;object-fit:contain;border-radius:50%;background:#edf4ff;border:2px solid white;margin-left:-7px}
+.couple-avatars img:first-child{margin-left:0}
+.help-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#eaf2ff 0%,#f7faff 58%,#dceaff 100%)}
+.sidebar-couple-art{display:block;width:100%;height:92px;object-fit:contain;object-position:center bottom;margin:-3px auto 5px;filter:drop-shadow(0 5px 4px #243e7020)}
+.help-card b{display:block;font-size:12px;line-height:1.4;color:#1c3674}
+.help-card p{font-size:10px;line-height:1.5}
+.balance-card{background:linear-gradient(115deg,#2458df 0%,#3975ed 55%,#78a8f5 100%);isolation:isolate}
+.balance-card:before{content:"";position:absolute;inset:auto -3% -46px 30%;height:120px;background:radial-gradient(ellipse at center,#c6e4ff66 0%,#ffffff00 68%);z-index:-1}
+.balance-illustration.couple-hero{width:255px;height:145px;margin-right:8px;flex:0 0 255px;z-index:1}
+.couple-hero>img{position:absolute;z-index:2;width:220px;height:158px;right:2px;bottom:-17px;object-fit:contain;filter:drop-shadow(0 7px 5px #17366b35)}
+.couple-hero .orbit{z-index:0}
+.hero-cloud{position:absolute;z-index:1;width:60px;height:20px;border-radius:30px;background:#ffffffb8;filter:blur(.3px)}
+.hero-cloud:before,.hero-cloud:after{content:"";position:absolute;bottom:0;border-radius:50%;background:inherit}
+.hero-cloud:before{width:25px;height:25px;left:10px}.hero-cloud:after{width:19px;height:19px;right:8px}
+.hero-cloud-one{left:-18px;bottom:22px}.hero-cloud-two{right:4px;top:6px;transform:scale(.7)}
+.adventure-card{background:linear-gradient(180deg,#fff 0%,#f9fbff 100%)}
+.adventure-card.blue{border-color:#dce8ff}
+.adventure-card.mint{border-color:#d8f0e5}
+.adventure-card.amber{border-color:#f5e6c8}
+.adventure-scene{height:158px;border:1px solid #ffffffb5;box-shadow:inset 0 0 0 1px #ffffff50}
+.adventure-scene:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 18%,#ffffffc9 0 2px,transparent 3px),radial-gradient(circle at 83% 25%,#ffffffb5 0 2px,transparent 3px);background-size:31px 27px;opacity:.55;pointer-events:none}
+.paired-character{width:100px;height:92px;top:-2px}
+.adventure-card .adventure-percent{font-size:26px}
+.adventure-bubble{min-height:38px;align-items:center;font-size:10px}
+.calendar-brand-mark{display:inline-flex;align-items:center;justify-content:center}
+.calendar-brand-mark .brand-logo{width:15px;height:15px;border-radius:4px;box-shadow:none;border:0;background:transparent}
+.calendar-brand-mark .brand-logo img{width:15px;height:15px}
+.calendar-dots{display:flex;justify-content:center;align-items:center;gap:2px;min-height:17px;margin-top:2px}
+.calendar-events .brand-logo{width:22px;height:22px;flex-shrink:0}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.category-manager{grid-column:1/-1}
+.category-add-row{display:grid;grid-template-columns:145px minmax(0,1fr) auto;gap:9px;margin:13px 0}
+.category-group{padding:12px 0;border-top:1px solid var(--line)}
+.category-group>b{font-size:11px}
+.category-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.category-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 9px;background:var(--canvas);border:1px solid var(--line);border-radius:999px;font-size:10px}
+.category-chip button{border:0;background:transparent;color:var(--muted);font-size:15px;line-height:1;cursor:pointer}
+.category-chip button:hover{color:#d34f61}
+@media(max-width:760px){
+ .sidebar{overflow-y:auto;padding-bottom:22px}
+ .sidebar nav{overflow:visible;flex:0 0 auto}
+ .sidebar-bottom{margin-top:18px}
+ .balance-illustration.couple-hero{width:132px;height:105px;flex:0 0 132px;margin-right:-5px}
+ .couple-hero>img{width:142px;height:112px;right:-5px;bottom:-4px}
+ .couple-hero .orbit{display:none}
+ .hero-cloud-one{left:-7px;bottom:13px;transform:scale(.65)}
+ .hero-cloud-two{right:-5px;top:2px;transform:scale(.55)}
+ .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .adventure-groups{grid-template-columns:1fr}
+ .adventure-scene{height:185px}
+ .paired-character{width:108px;height:104px;top:-3px}
+ .category-add-row{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+ .balance-card{min-height:154px;padding:18px 16px}
+ .balance-copy h2{font-size:23px;letter-spacing:-.8px}
+ .balance-foot{font-size:8px;gap:5px}
+ .balance-illustration.couple-hero{width:112px;flex-basis:112px}
+ .couple-hero>img{width:124px;height:104px;right:-10px}
+ .adventure-card{padding:14px 12px 12px}
+ .adventure-scene{height:175px;margin-top:9px}
+ .paired-character{width:100px;height:96px}
+ .adventure-percent{font-size:22px!important}
+}
+
+/* SOLA v0.7 — warmer couple hero, cleaner adventure scenes, wallet details, event calendar */
+.balance-card{gap:8px}
+.balance-illustration.couple-hero{display:block!important;visibility:visible!important;opacity:1!important;flex:0 0 245px;width:245px;height:150px;margin-right:0;transform:none;position:relative}
+.couple-hero>img{width:225px;height:164px;right:0;bottom:-17px;object-fit:contain}
+.couple-hero .float-chip{background:#ffffff2c;border-color:#ffffff55}
+.adventure-scene{background-image:none!important;background-color:#dcecff;background:linear-gradient(180deg,#9ed5ff 0%,#dff3ff 64%,#b8e7a8 65%,#86d28b 100%)!important;box-shadow:inset 0 -15px 0 rgba(255,255,255,.16),inset 0 0 0 1px rgba(255,255,255,.5)!important}
+.adventure-lane.mint .adventure-scene{background:linear-gradient(180deg,#a9e4c8 0%,#e5f8e8 62%,#b5e8a7 63%,#77ca8b 100%)!important}
+.adventure-lane.amber .adventure-scene{background:linear-gradient(180deg,#ffe0a5 0%,#fff2d5 62%,#f2df9f 63%,#dfc66e 100%)!important}
+.adventure-scene:before{content:"";position:absolute;z-index:0;inset:0;background:radial-gradient(ellipse 36px 12px at 17% 23%,#ffffffd9 0 55%,transparent 60%),radial-gradient(ellipse 29px 10px at 22% 21%,#ffffffd9 0 55%,transparent 60%),radial-gradient(ellipse 40px 13px at 78% 18%,#ffffffd9 0 55%,transparent 60%),radial-gradient(ellipse 26px 9px at 83% 16%,#ffffffd9 0 55%,transparent 60%);opacity:.95;pointer-events:none}
+.adventure-scene:after{content:"";position:absolute;z-index:0;left:-6%;right:-6%;bottom:-33px;height:82px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#9bdc9c,#70c783);box-shadow:0 -8px 0 rgba(255,255,255,.25)}
+.adventure-lane.mint .adventure-scene:after{background:linear-gradient(180deg,#a6e4b3,#6ecb94)}
+.adventure-lane.amber .adventure-scene:after{background:linear-gradient(180deg,#f0dc9e,#d7bf69)}
+.adventure-scene .scene-overlay{z-index:1;background:linear-gradient(180deg,transparent 0 58%,rgba(255,255,255,.06) 100%)}
+.trail-line{top:130px!important;z-index:4!important;left:13%!important;right:13%!important}
+.trail-start,.trail-finish{top:70px!important;z-index:5!important}
+.checkpoint-row{top:119px!important;z-index:6!important}
+.paired-character{top:43px!important;width:116px!important;height:94px!important;z-index:7!important;transition:left 1.55s cubic-bezier(.18,.72,.2,1)!important}
+.paired-character img{object-position:center bottom}
+.paired-character.traveling{animation:pairedTravelBob .2s ease-in-out infinite alternate}
+@keyframes pairedTravelBob{from{transform:translate(-50%,1px) rotate(-1.5deg)}to{transform:translate(-50%,-2px) rotate(1.5deg)}}
+.account-number{font-size:9px;color:var(--muted);display:block;margin:0 0 7px;letter-spacing:.3px}
+.wallet-card .wallet-top .brand-logo{width:42px;height:42px}
+.calendar-weekdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:14px}
+.calendar-weekdays b{text-align:center;color:var(--muted);font-size:9px;padding:4px 0}
+.calendar-card-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:5px}
+.calendar-card-grid .calendar-blank{aspect-ratio:auto;min-height:72px}
+.calendar-day-card{min-width:0;min-height:76px;aspect-ratio:auto!important;padding:7px 3px 5px!important;border:1px solid #e8eef8!important;border-radius:12px!important;background:linear-gradient(180deg,#fff,#f8fbff)!important;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;color:var(--ink)!important;position:relative;transition:transform .18s,border-color .18s,box-shadow .18s}
+.calendar-day-card:hover{transform:translateY(-2px);border-color:#b9cdfb!important;box-shadow:0 5px 12px #2a5ce615}
+.calendar-day-card.selected{background:linear-gradient(180deg,#edf3ff,#e2ecff)!important;border:1.5px solid #2a5ce6!important;box-shadow:0 5px 12px #2a5ce61a}
+.calendar-day-card.today:not(.selected){border-color:#8eaaef!important}
+.calendar-day-number{font-size:10px;font-weight:850;line-height:1.1}
+.calendar-primary-brand{display:flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:8px;background:#fff;box-shadow:0 2px 5px #213b6812}
+.calendar-primary-brand .brand-logo{width:23px;height:23px;border:0;background:transparent;border-radius:6px}
+.calendar-primary-brand .brand-logo img{width:21px;height:21px;padding:1px}
+.calendar-event-kind{font-size:7px;font-weight:800;line-height:1;color:#61718c}
+.calendar-event-kind.income{color:#2a5ce6}.calendar-event-kind.expense{color:#d66d78}.calendar-event-kind.installment{color:#bd812b}
+.calendar-extra{position:absolute;right:3px;top:3px;padding:2px 4px;border-radius:8px;background:#2a5ce6;color:white;font-size:7px;font-weight:900}
+.calendar-no-event{font-size:9px;color:#c1ccdc;margin-top:13px}
+.calendar-legend{margin-top:13px!important}
+.calendar-events>div{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:7px;align-items:center;padding:8px 9px;border:1px solid var(--line);border-radius:11px;background:var(--surface);font-size:10px}
+.calendar-events .brand-logo{width:25px;height:25px;border-radius:7px}
+.calendar-events strong{font-size:10px;white-space:nowrap}
+@media(max-width:760px){
+ .balance-card{padding:18px 16px!important;min-height:154px!important;gap:0!important}
+ .balance-copy{max-width:calc(100% - 102px);min-width:0}
+ .balance-copy h2{font-size:clamp(19px,5.6vw,24px)!important;white-space:nowrap}
+ .balance-foot{font-size:7px!important;gap:4px!important;white-space:nowrap}
+ .balance-illustration.couple-hero{width:112px!important;flex:0 0 112px!important;height:112px!important;margin-right:-8px!important}
+ .couple-hero>img{width:132px!important;height:116px!important;right:-12px!important;bottom:-5px!important}
+ .hero-cloud-one{left:-3px;bottom:12px}.hero-cloud-two{right:-7px;top:4px}
+ .adventure-scene{height:190px!important}
+ .trail-line{top:132px!important}
+ .checkpoint-row{top:121px!important}
+ .paired-character{top:45px!important;width:108px!important;height:91px!important}
+ .calendar-card-grid{gap:4px}
+ .calendar-card-grid .calendar-blank{min-height:66px}
+ .calendar-day-card{min-height:66px!important;padding:6px 1px 4px!important;border-radius:9px!important}
+ .calendar-primary-brand{width:21px;height:21px;border-radius:6px}
+ .calendar-primary-brand .brand-logo,.calendar-primary-brand .brand-logo img{width:19px;height:19px}
+ .calendar-event-kind{font-size:6px}
+}
+@media(max-width:390px){
+ .balance-card{padding:16px 12px!important}
+ .balance-copy{max-width:calc(100% - 90px)}
+ .balance-illustration.couple-hero{width:98px!important;flex-basis:98px!important}
+ .couple-hero>img{width:119px!important;height:108px!important;right:-15px!important}
+ .balance-foot .separator{display:none}
+ .calendar-card-grid{gap:3px}
+ .calendar-day-card{min-height:60px!important}
+ .calendar-card-grid .calendar-blank{min-height:60px}
+}
+.dark .calendar-day-card{background:linear-gradient(180deg,#25344e,#202d45)!important;border-color:#34435f!important;color:#edf3ff!important}
+.dark .calendar-day-card.selected{background:linear-gradient(180deg,#2d4778,#293d65)!important;border-color:#7f9eea!important}
+.calendar-grid.calendar-card-grid button.calendar-day-card{aspect-ratio:auto!important;border:1px solid #e8eef8!important;background:linear-gradient(180deg,#fff,#f8fbff)!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;color:var(--ink)!important}
+.calendar-grid.calendar-card-grid button.calendar-day-card.selected{background:linear-gradient(180deg,#edf3ff,#e2ecff)!important;border:1.5px solid #2a5ce6!important;color:#203e87!important}
+.calendar-grid.calendar-card-grid button.calendar-day-card.today:not(.selected){outline:0!important;border-color:#8eaaef!important}
+.calendar-day-meta{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px}
+
+/* SOLA redesign pass: clearer hierarchy, softer landscape palette, and usable wallet rail */
+:root{--blue:#2864e8;--blue2:#5b91f2;--canvas:#f4f8ff;--soft:#edf4ff;--line:#e3ebf8;--shadow:0 10px 28px rgba(39,82,153,.07)}
+body{background:var(--canvas)}
+.sidebar{background:linear-gradient(180deg,#fff 0%,#f9fbff 76%,#f1f6ff 100%);border-color:#e4edfb}
+.brand-head{padding-bottom:20px}.logo-mark{border-radius:15px;box-shadow:0 8px 20px #2864e833}
+.nav-item{border-radius:12px;padding:12px;font-size:12px}.nav-item.active{background:linear-gradient(100deg,#eaf1ff,#f4f7ff);box-shadow:inset 3px 0 #2864e8}
+.content{max-width:1580px;padding-top:28px}.page-heading{margin-bottom:18px}.page-heading h1{font-size:27px}.eyebrow{letter-spacing:1.25px}
+.balance-card{border-radius:24px;min-height:178px;padding:28px 32px;background:linear-gradient(112deg,#2460e8 0%,#3f82f0 57%,#79b5f4 100%);box-shadow:0 16px 32px #3179e52a}
+.balance-card:after{border-color:#ffffff30}.balance-copy h2{font-size:35px}.balance-illustration.couple-hero{width:270px;flex-basis:270px;height:160px}
+.metric-grid{gap:14px;margin:15px 0}.metric-card{border-radius:17px;padding:16px 17px;transition:transform .2s,box-shadow .2s}.metric-card:hover{transform:translateY(-2px);box-shadow:0 14px 30px #315a9a12}.metric-title{font-size:11px}.metric-value{font-size:18px}
+.panel,.wallet-card,.goal-card,.installment{border-radius:18px;box-shadow:0 8px 24px rgba(40,76,137,.055)}
+.dashboard-wallets{margin:14px 0;padding:17px 18px 18px}.dashboard-section-title{display:flex;align-items:center;gap:11px}.dashboard-section-title h3{margin-bottom:3px}.wallet-section-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:#e9f1ff;color:#2864e8}.wallet-carousel{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:13px 2px 3px;scrollbar-width:thin;scrollbar-color:#c4d5f4 transparent}.dashboard-wallet-card{flex:0 0 228px;scroll-snap-align:start;margin:0;padding:14px 15px;min-height:175px;background:linear-gradient(150deg,#fff,#f8fbff)}.dashboard-wallet-card:nth-child(4n+1){border-color:#d9e6ff;background:linear-gradient(145deg,#fff,#f2f6ff)}.dashboard-wallet-card:nth-child(4n+2){border-color:#f2e5c9;background:linear-gradient(145deg,#fff,#fffaf0)}.dashboard-wallet-card:nth-child(4n+3){border-color:#d8eee6;background:linear-gradient(145deg,#fff,#f1fbf7)}.dashboard-wallet-card>small{margin-top:10px}.dashboard-wallet-card h3{font-size:13px;margin:4px 0 2px}.dashboard-wallet-card .account-number{margin:2px 0 5px}.dashboard-wallet-card>b{font-size:17px}.dashboard-wallet-card .wallet-bottom{margin-top:10px;padding-top:8px}.dashboard-wallet-card .wallet-bottom button{display:grid;place-items:center;color:var(--blue)}.wallet-add-card{flex:0 0 172px;scroll-snap-align:start;border:1px dashed #b9cbed;background:#f9fbff;color:var(--muted);border-radius:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px}.wallet-add-card>span{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#e9f1ff;color:#2864e8}.wallet-add-card b{font-size:11px;color:var(--blue)}.wallet-add-card small{font-size:9px}.wallet-add-card:hover{border-color:#2864e8;background:#f2f7ff}
+.adventure-section{margin:19px 0}.adventure-heading{align-items:center}.adventure-heading h2{font-size:21px;letter-spacing:-.5px}.adventure-level{background:#fff6dc;border:1px solid #f2e2ad;color:#946915;border-radius:999px;padding:9px 13px}
+.adventure-groups{gap:14px}.adventure-lane{border-radius:19px;padding:16px 15px 14px;box-shadow:0 8px 25px rgba(34,75,142,.055)}.lane-head h3{font-size:16px}.lane-controls button{border-radius:10px}
+.adventure-scene{border-radius:17px;box-shadow:inset 0 0 0 1px #ffffff90!important}.adventure-card{border-radius:15px}.adventure-card:hover{transform:translateY(-2px);box-shadow:0 12px 25px #294a7b18}
+.dashboard-grid{margin-top:14px}.lower-grid{margin-top:14px}.dashboard-calendar{max-width:none}.dashboard-lower{grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr) minmax(330px,1.1fr)}
+.chart-empty{height:170px;display:grid;place-items:center;color:var(--muted);font-size:11px;background:linear-gradient(180deg,transparent,#f5f8ff);border-radius:12px}
+.btn-primary,.btn-outline,.icon-btn,.nav-item,.theme-choice,.calendar-day-card{transition:all .18s ease}.btn-primary{border-radius:12px}.btn-outline{border-radius:11px}.calendar-day-card{box-shadow:0 2px 7px #213b6808}
+.dark .sidebar{background:linear-gradient(180deg,#202b40,#1a263b)}.dark .dashboard-wallet-card{background:linear-gradient(145deg,#25344e,#202d45);border-color:#34435f}.dark .wallet-add-card{background:#202b40;border-color:#455b7c}.dark .wallet-section-icon{background:#293a5d;color:#a9c2ff}.dark .chart-empty{background:linear-gradient(180deg,transparent,#1c2940)}
+.dashboard-layout{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:15px;align-items:start}.dashboard-primary{min-width:0}.dashboard-aside{min-width:0;display:flex;flex-direction:column;gap:13px;padding-top:1px}.dashboard-aside .calendar-panel{max-width:none;margin:0}.dashboard-lower{grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr)}
+.family-adventure-card{position:relative;overflow:hidden;background:linear-gradient(160deg,#fff 0%,#f1f6ff 100%);border-color:#dfeaff}.family-adventure-card:before{content:"";position:absolute;width:180px;height:100px;border-radius:50%;background:#dceaff;right:-70px;top:65px;filter:blur(2px)}.family-adventure-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.family-trophy{display:grid;place-items:center;width:39px;height:39px;border-radius:14px;background:#fff3c9;color:#e8aa22}.family-adventure-card>img{position:relative;z-index:1;display:block;width:150px;height:104px;object-fit:contain;object-position:center bottom;margin:1px auto -4px;filter:drop-shadow(0 5px 5px #203e7020)}.family-adventure-card h3{font:800 15px 'Plus Jakarta Sans';margin:0 0 5px}.family-adventure-card>p{font-size:10px;line-height:1.5;color:var(--muted);margin:0 0 12px}.family-savings{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);margin-bottom:9px}.family-savings span{font-size:9px;color:var(--muted)}.family-savings b{font-size:12px}.quest-panel>p{font-size:10px;color:var(--muted);margin:7px 0 12px}.quest-count{font-size:11px;font-weight:800;color:var(--blue);background:#edf3ff;padding:6px 9px;border-radius:10px}.quest-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.quest-row>span{width:27px;height:27px;display:grid;place-items:center;border-radius:9px;background:#eef3ff;color:#5278cf}.quest-row.done>span{background:#e6f7ef;color:#26956d}.quest-row b,.quest-row small{display:block}.quest-row b{font-size:10px}.quest-row small{font-size:8px;color:var(--muted);margin-top:3px}.quest-row i{font-style:normal;font-size:8px;color:var(--muted)}.quest-row.done i{color:#258c70;font-weight:800}.quest-progress{height:5px;background:#edf1f8;border-radius:99px;overflow:hidden;margin-top:8px}.quest-progress span{height:100%;display:block;border-radius:99px;background:linear-gradient(90deg,#2a5ce6,#83b5fa);transition:width .4s ease}.latest-activity-panel .panel-head{margin-bottom:5px}.mini-activity{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px solid var(--line)}.mini-activity .activity-icon{width:30px;height:30px;flex:none}.mini-activity>div{min-width:0}.mini-activity b,.mini-activity small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mini-activity b{font-size:9px}.mini-activity small{font-size:8px;color:var(--muted);margin-top:3px}.dark .family-adventure-card{background:linear-gradient(160deg,#25344e,#202d45);border-color:#34435f}.dark .family-adventure-card:before{background:#2c4267}.dark .quest-count{background:#293a5d;color:#a9c2ff}
+@media(max-width:1360px){.dashboard-layout{grid-template-columns:minmax(0,1fr)}.dashboard-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.dashboard-aside .calendar-panel{grid-column:1/-1}}
+@media(max-width:760px){.dashboard-layout{grid-template-columns:minmax(0,1fr)}.dashboard-aside{grid-template-columns:minmax(0,1fr);gap:11px}.dashboard-aside .calendar-panel{grid-column:auto}.dashboard-lower{grid-template-columns:minmax(0,1fr)}.family-adventure-card>img{width:170px;height:112px}.dashboard-primary>.dashboard-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Misi & Quest */
+.missions-page{max-width:1480px;margin:0 auto}.missions-title-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:19px}.missions-title-row h1{font:800 26px 'Plus Jakarta Sans';letter-spacing:-.7px;margin:4px 0}.missions-title-row p{font-size:11px;color:var(--muted);margin:0}.missions-active-member{display:flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:10px;font-weight:700}.mini-avatar{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#e5edff;color:var(--blue);font-weight:900}.mission-hero{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;min-height:204px;padding:24px 30px;border-radius:23px;color:#fff;background:linear-gradient(112deg,#265fe3 0%,#4286ee 62%,#80b8f1 100%);box-shadow:0 15px 35px #2b69df26}.mission-hero:after{content:"";position:absolute;width:280px;height:180px;right:-35px;bottom:-125px;border:1px solid #ffffff45;border-radius:50%;box-shadow:0 0 0 28px #ffffff12,0 0 0 57px #ffffff0b}.mission-hero-copy{position:relative;z-index:2;max-width:520px}.mission-hero-kicker{display:flex;align-items:center;gap:6px;color:#e6efff;font-size:9px;letter-spacing:1.4px;font-weight:850}.mission-level-line{display:flex;align-items:center;gap:12px;margin-top:6px}.mission-level-line h2{font:800 24px 'Plus Jakarta Sans';margin:0;letter-spacing:-.5px}.mission-level-line>span{border:1px solid #ffffff50;background:#ffffff20;border-radius:999px;padding:5px 9px;font-size:9px;font-weight:800}.mission-hero-copy>p{font-size:10px;color:#ecf3ff;margin:8px 0}.mission-xp-track{height:9px;max-width:390px;border-radius:99px;background:#ffffff40;overflow:hidden;margin-top:14px}.mission-xp-track i{height:100%;display:block;border-radius:99px;background:linear-gradient(90deg,#ffe58a,#fff5cc);transition:width .5s ease}.mission-xp-caption{display:flex;justify-content:space-between;max-width:390px;font-size:9px;color:#eaf1ff;margin-top:6px}.mission-next-reward{display:flex;align-items:center;gap:6px;font-size:10px;color:#fff3c7;margin-top:12px}.mission-next-reward b{color:#fff}.mission-hero>img{position:absolute;z-index:1;width:220px;height:190px;object-fit:contain;right:37px;bottom:-7px;filter:drop-shadow(0 9px 7px #18386a30)}
+.mission-tabs{display:flex;gap:7px;overflow:auto;padding:4px 1px 12px;margin-top:17px;scrollbar-width:none}.mission-tabs::-webkit-scrollbar{display:none}.mission-tabs button{flex:0 0 auto;min-width:94px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font-size:10px;font-weight:750}.mission-tabs button.selected{background:#2b64e5;color:#fff;border-color:#2b64e5;box-shadow:0 5px 13px #2b64e526}.mission-page-layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:15px;align-items:start}.mission-list-column{min-width:0}.mission-list-heading{display:flex;justify-content:space-between;align-items:flex-end;margin:4px 0 12px}.mission-list-heading h2,.mission-section-heading h2{font:800 17px 'Plus Jakarta Sans';letter-spacing:-.35px;margin:0 0 4px}.mission-list-heading p,.mission-section-heading p{font-size:10px;color:var(--muted);margin:0}.mission-list-heading>span,.achievement-count{padding:6px 9px;border-radius:999px;background:#edf3ff;color:#3764c7;font-size:9px;font-weight:800}.mission-card{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;padding:16px;margin-bottom:11px;background:var(--surface);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s}.mission-card:hover{transform:translateY(-1px);box-shadow:0 12px 28px #315a9a13}.mission-category-icon{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:#f1efff;color:#7165ca}.mission-category-icon svg{width:18px;height:18px}.mission-category-icon.finance{background:#eaf2ff;color:#2c66e6}.mission-card-content{min-width:0}.mission-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.mission-category-label{font-size:8px;letter-spacing:.45px;text-transform:uppercase;color:var(--muted);font-weight:800}.mission-reward{display:flex;align-items:center;gap:4px;border-radius:999px;background:#fff6db;color:#9c7317;padding:5px 8px;font-size:9px;font-weight:850;white-space:nowrap}.mission-card h3{font:800 13px 'Plus Jakarta Sans';margin:8px 0 4px}.mission-card-content>p{font-size:10px;line-height:1.55;color:var(--muted);margin:0}.mission-rule{font-size:9px;line-height:1.5;color:#61708b;background:#f6f8fd;border-radius:9px;padding:8px 10px;margin-top:9px}.mission-rule b{color:#3a4965}.mission-card-progress{display:flex;align-items:center;gap:9px;margin-top:11px}.mission-progress-track{flex:1;height:7px;border-radius:99px;background:#edf1f8;overflow:hidden}.mission-progress-track i{height:100%;display:block;border-radius:inherit;background:linear-gradient(90deg,#3772eb,#8bc6f6);transition:width .35s}.mission-card-progress>span{font-size:9px;font-weight:800;color:#65738c;white-space:nowrap}.mission-confirmations{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px;color:#73819a}.mission-confirmations>span{padding:4px 7px;border:1px solid var(--line);border-radius:999px;font-size:8px}.mission-confirmations>span.confirmed{background:#eaf8f0;color:#258c70;border-color:#ccebdc}.mission-card-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.mission-status{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:9px;font-weight:750}.mission-status i{width:7px;height:7px;border-radius:50%;background:#aab5c6}.mission-status.status-in_progress i{background:#e8aa37}.mission-status.status-completed i{background:#39aa7d}.mission-status.status-claimed i{background:#3772eb}.mission-action{min-height:36px}.mission-claimed{display:flex;align-items:center;gap:5px;color:#258c70;font-size:9px;font-weight:800}.mission-side-column{display:flex;flex-direction:column;gap:12px;padding-top:36px}.mission-side-column .panel{padding:15px}.mission-side-heading{display:flex;align-items:center;gap:9px}.mission-side-heading h3{font:800 12px 'Plus Jakarta Sans';margin:0 0 3px}.mission-side-heading p{font-size:8px;color:var(--muted);margin:0}.streak-icon,.recent-xp-icon,.how-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#fff0e5;color:#ed8b3b}.recent-xp-icon{background:#fff4d7;color:#cf9b24}.streak-number{font:850 26px 'Plus Jakarta Sans';margin:14px 0 10px}.streak-number small{font:600 9px 'DM Sans';color:var(--muted)}.streak-week{display:flex;justify-content:space-between;gap:5px}.streak-week span{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#f1f4f9;color:#8a96aa;font-size:8px;font-weight:800}.streak-week span.active{background:#fff0dd;color:#dc8532}.mission-side-note{font-size:8px;color:var(--muted);line-height:1.5;margin:10px 0 0}.xp-history-row{display:grid;grid-template-columns:25px minmax(0,1fr) auto;gap:7px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.xp-history-row>span{width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:#fff5dc;color:#c89b30}.xp-history-row b,.xp-history-row small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.xp-history-row b{font-size:8px}.xp-history-row small{font-size:8px;color:var(--muted);margin-top:3px}.xp-history-row strong{font-size:8px;color:#258c70}.mission-recent-xp>.text-link{margin-top:10px}.xp-empty{padding:15px 2px;color:var(--muted);font-size:9px;line-height:1.5}.how-icon{background:#eaf2ff;color:#2d66e4}.mission-how-card h3{font:800 11px 'Plus Jakarta Sans';margin:10px 0 5px}.mission-how-card p,.mission-how-card small{font-size:9px;line-height:1.5;color:var(--muted);margin:0 0 7px}.mission-how-card small{font-size:8px}
+.mission-milestones,.mission-badges-preview{margin-top:21px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.mission-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}.mission-section-heading .section-kicker{display:block;margin-bottom:5px}.milestone-rail{display:flex;overflow-x:auto;gap:0;padding:17px 1px 5px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#c7d6f3 transparent}.milestone{position:relative;flex:1 0 145px;min-width:145px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:0 12px 0 2px;scroll-snap-align:start}.milestone-marker{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#eef1f6;color:#98a3b4;z-index:2}.milestone.unlocked .milestone-marker{background:#e4f7ee;color:#2a9a70}.milestone.current .milestone-marker{box-shadow:0 0 0 4px #e8f0ff;border:2px solid #2b64e5;background:#fff;color:#2b64e5}.milestone small{font-size:8px;color:var(--muted);margin-top:4px}.milestone b{font-size:9px}.milestone em{font-size:8px;color:#72809a;font-style:normal}.milestone-reward{display:flex;align-items:center;gap:4px;color:#92711f;font-size:8px;margin-top:3px}.milestone-connector{position:absolute;left:33px;right:0;top:14px;height:2px;background:#e6ebf3;z-index:1}.milestone.unlocked .milestone-connector{background:#bfe7d4}.badge-strip,.achievement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}.earned-badge{display:flex;align-items:center;gap:9px;min-width:0;border:1px solid var(--line);border-radius:13px;padding:11px;background:linear-gradient(140deg,#fff,#f8faff)}.earned-badge>span{width:34px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;background:#fff3d5;color:#ce9b24;font-size:19px}.earned-badge b,.earned-badge small,.earned-badge em{display:block}.earned-badge b{font-size:9px}.earned-badge small{font-size:8px;color:var(--muted);line-height:1.4;margin-top:3px}.earned-badge em{font-size:8px;color:#74819a;font-style:normal;margin-top:5px}.badge-empty{display:flex;align-items:center;gap:8px;padding:15px 0 0;font-size:9px;color:var(--muted)}.badge-empty svg{color:#c49b32}.achievements-panel{max-width:1000px}.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:18px}.earned-badge.large{padding:16px}.earned-badge.large>span{width:46px;height:46px;font-size:23px}.mission-empty{display:flex;flex-direction:column;align-items:center;text-align:center;padding:35px 15px}.mission-empty>span{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:#edf3ff;color:#3970e7}.mission-empty h3{font:800 13px 'Plus Jakarta Sans';margin:11px 0 5px}.mission-empty p{font-size:10px;color:var(--muted);max-width:320px;line-height:1.5}.mission-toast{position:fixed;z-index:60;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;background:#17233f;color:#fff;padding:11px 15px;border-radius:12px;font-size:10px;box-shadow:0 12px 35px #14213b35;max-width:min(92vw,470px)}.mission-toast svg{color:#97e3bd;flex:none}.mission-toast button{border:0;background:transparent;color:#d9e4f6;font-size:18px;margin-left:4px}
+.dark .mission-rule{background:#273650;color:#b9c6dd}.dark .mission-rule b{color:#edf2ff}.dark .mission-category-icon{background:#302d50;color:#beb6ff}.dark .mission-category-icon.finance{background:#293a5d;color:#a9c2ff}.dark .mission-tabs button{background:var(--surface)}.dark .mission-tabs button.selected{background:#2b64e5}.dark .mission-list-heading>span,.dark .achievement-count{background:#293a5d;color:#a9c2ff}.dark .mission-progress-track,.dark .quest-progress{background:#36435b}.dark .streak-week span{background:#303d57;color:#aebbd0}.dark .streak-week span.active{background:#593f30;color:#ffc17a}.dark .earned-badge{background:linear-gradient(140deg,#25344e,#202d45)}.dark .mission-hero{color:#fff}
+@media(max-width:1100px){.mission-page-layout{grid-template-columns:minmax(0,1fr)}.mission-side-column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-top:0}.mission-how-card{grid-column:1/-1}}
+@media(max-width:760px){.missions-title-row{align-items:flex-start}.missions-title-row h1{font-size:22px}.missions-title-row p{max-width:260px;line-height:1.5}.mission-hero{min-height:170px;padding:18px 18px;border-radius:19px}.mission-hero-copy{max-width:calc(100% - 100px)}.mission-level-line h2{font-size:18px}.mission-hero>img{width:145px;height:140px;right:-8px;bottom:-5px}.mission-next-reward{font-size:8px;max-width:240px;flex-wrap:wrap}.mission-page-layout{grid-template-columns:minmax(0,1fr)}.mission-card{padding:13px;grid-template-columns:35px minmax(0,1fr);gap:9px}.mission-category-icon{width:34px;height:34px;border-radius:11px}.mission-card-top{align-items:flex-start}.mission-category-label{font-size:7px}.mission-card h3{font-size:12px}.mission-card-footer{align-items:flex-start;flex-direction:column}.mission-card-footer>button{min-height:42px;width:100%;justify-content:center}.mission-side-column{grid-template-columns:minmax(0,1fr)}.mission-how-card{grid-column:auto}.mission-milestones,.mission-badges-preview{padding:14px}.milestone{flex-basis:136px;min-width:136px}.badge-strip{grid-template-columns:minmax(0,1fr)}.achievement-grid{grid-template-columns:minmax(0,1fr)}.mission-section-heading{align-items:flex-start}.mission-section-heading h2{font-size:15px}.mission-toast{bottom:14px;font-size:9px}}
+@media(max-width:390px){.missions-title-row .missions-active-member{font-size:0;padding:6px}.missions-title-row .mini-avatar{font-size:11px}.mission-hero{min-height:158px;padding:15px}.mission-hero-copy{max-width:calc(100% - 80px)}.mission-hero>img{width:123px;height:125px;right:-15px}.mission-level-line{gap:7px}.mission-level-line h2{font-size:16px}.mission-xp-track{max-width:100%}.mission-tabs button{min-width:86px;padding:9px 12px}.mission-card-top{flex-wrap:wrap}.mission-card-footer .mission-status{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.mission-card,.mission-xp-track i,.mission-progress-track i,.quest-progress span{transition:none}}
+.mission-list-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px}.mission-list-toolbar .mission-tabs{min-width:0;flex:1}.mission-create-toggle{flex:none;display:flex;align-items:center;gap:6px;min-height:38px;white-space:nowrap}.mission-create-form{margin:2px 0 15px;padding:16px;border:1px solid var(--line);border-radius:16px}.mission-create-heading{margin-bottom:13px}.mission-create-heading b,.mission-create-heading small{display:block}.mission-create-heading b{font-size:12px}.mission-create-heading small{font-size:9px;color:var(--muted);margin-top:4px}.mission-create-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.mission-create-grid label{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:9px;font-weight:750}.mission-create-grid input,.mission-create-grid select,.mission-create-grid textarea{width:100%;min-width:0;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);padding:10px 11px;font:500 11px 'DM Sans',sans-serif}.mission-create-grid textarea{resize:vertical}.mission-create-description{grid-column:1/-1}.mission-create-actions{display:flex;justify-content:flex-end;margin-top:12px}.mission-create-actions button{display:flex;align-items:center;gap:6px;min-height:40px}.dark .mission-create-grid input,.dark .mission-create-grid select,.dark .mission-create-grid textarea{background:#1d2a40;color:var(--ink)}
+.mission-event-date{margin-top:8px;color:#52678b;font-size:9px;font-weight:750}.mission-cancel{border:0;background:transparent;color:#a65b61;padding:8px;font:700 9px 'DM Sans',sans-serif;cursor:pointer}.streak-week span{min-width:27px;padding:0 4px}
+@media(max-width:560px){.mission-list-toolbar{align-items:flex-start;flex-direction:column;gap:0}.mission-list-toolbar .mission-tabs{width:100%}.mission-create-toggle{margin:0 0 10px;min-height:42px}.mission-create-grid{grid-template-columns:minmax(0,1fr)}.mission-create-description{grid-column:auto}.mission-create-actions button{width:100%;justify-content:center}}
+.topbar-leading{display:flex;align-items:center;gap:12px;min-width:0}.local-mode-badge{border-radius:999px;padding:5px 8px;background:#fff5d8;color:#8c6a18;font-size:8px;font-weight:850;white-space:nowrap}.user-switch{border:0;background:transparent;color:var(--ink);font:inherit}.contribution-target{display:flex;align-items:center;min-height:39px;font-weight:800}.contribution-note{font-size:9px;color:var(--muted);line-height:1.55;background:var(--canvas);border-radius:9px;padding:10px;margin:12px 0 0}
+@media(max-width:760px){.topbar-leading{gap:6px}.local-mode-badge{font-size:7px;padding:4px 6px}.user-switch{gap:6px;padding-left:8px}.user-switch .user-name{display:none}}
+@media(max-width:1100px){.dashboard-lower{grid-template-columns:minmax(0,1fr) minmax(250px,1fr)}.dashboard-calendar{grid-column:1/-1}.dashboard-wallet-card{flex-basis:220px}}
+@media(max-width:760px){.content{padding:21px 15px 34px}.page-heading h1{font-size:22px}.page-heading{align-items:flex-start}.page-heading>.btn-primary{flex:0 0 auto}.balance-card{border-radius:20px}.metric-grid{gap:9px}.metric-card{padding:13px;border-radius:15px}.metric-value{font-size:15px}.dashboard-wallets{padding:14px 12px}.dashboard-wallets>.panel-head{align-items:flex-start}.dashboard-wallets .panel-head>.btn-outline{padding:8px 9px;font-size:9px}.dashboard-wallet-card{flex-basis:215px;min-height:168px}.wallet-add-card{flex-basis:150px}.adventure-heading{align-items:flex-start;gap:10px}.adventure-heading h2{font-size:18px}.adventure-level{font-size:9px;padding:7px 9px;white-space:nowrap}.dashboard-grid,.dashboard-lower{grid-template-columns:minmax(0,1fr)}.dashboard-calendar{grid-column:auto}.chart-wrap{height:190px}.calendar-panel{max-width:none}}
+@media(max-width:390px){.content{padding-left:11px;padding-right:11px}.page-heading>.btn-primary{padding:10px;font-size:0;gap:0}.page-heading>.btn-primary svg{width:18px;height:18px}.balance-card{padding:16px 13px!important}.dashboard-wallets .panel-head{gap:7px}.dashboard-wallets .dashboard-section-title{gap:7px}.dashboard-wallets .wallet-section-icon{width:32px;height:32px}.dashboard-wallets .panel-head>.btn-outline{font-size:0;gap:0;width:34px;height:34px;justify-content:center;padding:0}.dashboard-wallets .panel-head>.btn-outline svg{width:17px;height:17px}.adventure-level{display:none}}
+
+/* Reference fidelity pass — desktop, tablet and mobile */
+:root{--sola-sky:#e7f0fd;--sola-blue:#1f73f6;--sola-blue-light:#2684f8;--sola-lavender:#eeeaff;--sola-mint:#e9f8f0;--sola-yellow:#fff3cf;--sola-coral:#fff0eb;--sola-radius-card:16px;--sola-shadow-soft:0 5px 18px rgba(43,82,145,.07)}
+.sidebar{width:220px;padding:22px 15px 17px}
+.main{margin-left:220px;width:calc(100% - 220px)}
+.topbar{height:76px;padding:0 24px}
+.content{max-width:1580px;padding:28px 16px 48px}
+.dashboard-welcome{display:flex;flex-direction:column;gap:4px}
+.dashboard-welcome b{font:800 15px 'Plus Jakarta Sans';letter-spacing:-.25px;color:var(--ink)}
+.dashboard-welcome small{font-size:10px;color:var(--muted)}
+.content:has(.dashboard-layout)>.page-heading{display:none}
+.dashboard-layout{grid-template-columns:minmax(0,2.08fr) minmax(360px,.98fr);gap:14px}
+.dashboard-aside{gap:12px}
+.balance-card{height:178px;min-height:178px;box-sizing:border-box;padding:20px 28px;border-radius:20px;background:linear-gradient(108deg,#1f73f6 0%,#2684f8 72%,#3f91f5 100%);box-shadow:0 10px 24px rgba(31,115,246,.16)}
+.balance-card:after{right:115px;top:-230px}
+.balance-illustration.couple-hero{width:340px;flex-basis:340px;height:190px;margin-right:-2px}
+.couple-hero>img{width:350px;height:240px;right:-12px;bottom:-36px;object-fit:contain}
+.balance-illustration.couple-hero .orbit,.balance-illustration.couple-hero .float-chip{display:none}
+.metric-card{height:116px;min-height:116px;box-sizing:border-box;padding:10px 13px}
+.metric-icon{margin-bottom:6px}
+.metric-title{margin-bottom:4px}
+.metric-card small{margin-top:4px}
+.metric-grid{margin-top:11px}
+.dashboard-wallets{margin:10px 0;padding:15px 16px 16px;border-radius:16px}
+.dashboard-wallet-card{flex-basis:192px;min-height:176px;padding:12px 12px}
+.dashboard-wallet-card .brand-logo{width:64px!important;height:34px!important}
+.dashboard-wallet-card .owner-pill{font-size:8px;padding:5px 7px}
+.wallet-panel-actions{display:flex;align-items:center;gap:6px}
+.wallet-scroll-btn{width:30px;height:30px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);display:grid;place-items:center}
+.wallet-scroll-btn:hover{border-color:#9bb8f5;color:var(--blue)}
+.dashboard-wallets .panel-head>.wallet-panel-actions>.btn-outline{margin-left:3px}
+.wallet-carousel{scrollbar-width:none;scroll-behavior:smooth;overscroll-behavior-x:contain;touch-action:pan-x}
+.wallet-carousel::-webkit-scrollbar{display:none}
+.adventure-section{margin-top:8px}
+.adventure-heading>div>.section-kicker{display:none}
+.adventure-groups{gap:11px}
+.adventure-lane{padding:9px;border-radius:16px;box-shadow:0 4px 16px rgba(43,82,145,.055)}
+.adventure-lane .lane-head{min-height:18px;margin:0;justify-content:flex-end}
+.adventure-lane .lane-head>div:first-child{display:none}
+.adventure-scene{height:176px!important}
+.calendar-day-card{min-height:80px!important;border-radius:11px!important}
+.calendar-primary-brand .brand-logo{width:25px!important;height:25px!important;border-radius:8px}
+.mission-card{grid-template-columns:88px minmax(0,1fr)}
+.mission-category-icon.mission-art{width:88px;height:88px;overflow:hidden;background:#fff;border-radius:14px;box-shadow:0 4px 12px rgba(42,76,136,.13)}
+.mission-category-icon.mission-art>img{width:100%;height:100%;display:block;object-fit:cover}
+@media(max-width:1100px){.dashboard-layout{grid-template-columns:minmax(0,1fr)}.dashboard-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.dashboard-aside .calendar-panel{grid-column:1/-1}}
+@media(max-width:760px){
+ .sidebar{width:min(290px,84vw)}.main{margin-left:0;width:100%}
+ .topbar{height:65px;padding:0 14px;gap:8px}.topbar-leading{min-width:0;flex:1}.dashboard-welcome b{font-size:13px}.dashboard-welcome small{font-size:9px}.top-actions{gap:6px}.top-actions .icon-btn{width:33px;height:33px}.user-switch{padding-left:7px}.local-mode-badge{display:none}
+ .content{padding:20px 14px 32px}.balance-card{height:136px;min-height:136px;padding:14px 16px;border-radius:19px}.balance-copy h2{font-size:25px;margin:8px 0}.balance-foot{font-size:8px;gap:6px}.balance-illustration.couple-hero{width:180px;flex-basis:180px;height:124px;margin-right:-8px}.balance-illustration.couple-hero>img{width:230px;height:178px;max-width:none;max-height:none;right:-28px;bottom:-28px;object-fit:contain}.orbit,.float-chip{display:none}
+  .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric-card{height:94px;min-height:94px;box-sizing:border-box;padding:10px 12px}.metric-icon{width:28px;height:28px;margin-bottom:5px}.metric-title{font-size:9px}.metric-value{font-size:14px}.metric-card small{display:none}.dashboard-wallets{padding:13px 11px}.dashboard-wallets>.panel-head{gap:6px}.dashboard-wallets .panel-head>.wallet-panel-actions{gap:4px}.wallet-scroll-btn{width:30px;height:30px}.dashboard-wallets .panel-head>.wallet-panel-actions>.btn-outline{font-size:0;width:32px;height:32px;padding:0;justify-content:center}.dashboard-wallet-card{flex-basis:218px;min-height:168px}.dashboard-wallet-card .brand-logo{width:52px!important;height:32px!important}.wallet-add-card{flex-basis:150px}
+  .dashboard-aside{grid-template-columns:minmax(0,1fr)}.dashboard-aside .calendar-panel{grid-column:auto}.adventure-groups{grid-template-columns:minmax(0,1fr)!important}.adventure-lane:last-child{grid-column:auto}.adventure-lane{padding:13px}.adventure-scene{height:220px!important}.mission-card{grid-template-columns:60px minmax(0,1fr)}.mission-category-icon.mission-art{width:60px;height:60px}
+}
+@media(max-width:390px){.content{padding-left:12px;padding-right:12px}.topbar{padding-left:11px;padding-right:11px}.balance-card{min-height:124px;padding:15px 12px}.balance-copy .overline{font-size:7px}.balance-copy h2{font-size:22px}.balance-illustration.couple-hero{width:150px;flex-basis:150px;height:100px}.couple-hero>img{transform:scale(1.18);transform-origin:right bottom}.wallet-scroll-btn{width:27px;height:27px}.dashboard-wallets .panel-head>.wallet-panel-actions>.btn-outline{width:29px;height:29px}}
+@media(max-width:760px){.adventure-lane .lane-head{min-height:48px;margin:0 0 7px;justify-content:space-between}.adventure-lane .lane-head>div:first-child{display:block}.adventure-lane .lane-head .adventure-kicker{display:none}.adventure-lane .lane-head h3{font-size:16px;margin:0 0 2px}.adventure-lane .lane-head p{font-size:10px;margin:0}}
+@media(max-width:360px){.topbar{padding-left:8px;padding-right:8px;gap:5px}.topbar-leading{gap:0}.dashboard-welcome b{font-size:11px;white-space:nowrap}.dashboard-welcome small{display:none}.top-actions{gap:4px}.top-actions .icon-btn{width:30px;height:30px}.user-switch{gap:4px;padding-left:5px}.user-switch .avatar{width:29px;height:29px}.user-switch>svg{width:12px}.balance-foot{font-size:7px}.adventure-lane .lane-head h3{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.wallet-carousel{scroll-behavior:auto}.adventure-character,.paired-character,.mission-card,.mission-progress-track i,.quest-progress span{animation:none!important;transition:none!important}}
+.summary-filter-row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin:12px 0 0}.summary-filter-title{font-size:11px;font-weight:800;color:var(--ink);white-space:nowrap}.summary-month-control{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:10px;font-weight:700}.summary-month-control input{width:148px;min-width:0;height:44px;box-sizing:border-box;border:1px solid var(--line);border-radius:11px;padding:0 10px;background:var(--surface);color:var(--ink);font:700 12px 'Plus Jakarta Sans',sans-serif}.summary-month-control input:focus-visible{outline:3px solid #2a5ce633;border-color:var(--blue)}
+@media(max-width:390px){.summary-month-control{gap:6px}.summary-month-control input{width:128px;padding:0 7px}.summary-filter-title{font-size:10px}}
+@media(max-width:560px){.mission-milestones .mission-section-heading{align-items:flex-start}.mission-milestones .milestone-rail{position:relative;display:flex;flex-direction:column;gap:10px;overflow:visible;padding:14px 0 2px;scroll-snap-type:none}.mission-milestones .milestone-rail::before{content:"";position:absolute;left:17px;top:31px;bottom:19px;width:2px;border-radius:2px;background:#e4eaf3}.mission-milestones .milestone{position:relative;z-index:1;display:grid;grid-template-columns:36px minmax(0,1fr);align-items:start;gap:10px;flex:none;width:100%;min-width:0;padding:0;scroll-snap-align:none}.mission-milestones .milestone-marker{grid-column:1;grid-row:1;width:36px;height:36px;box-sizing:border-box;border:3px solid var(--surface);font-size:14px}.mission-milestones .milestone-copy{display:flex;flex-direction:column;gap:4px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:13px;background:var(--surface);transition:background .2s,border-color .2s,box-shadow .2s}.mission-milestones .milestone.current .milestone-copy{border-color:#b9ccfa;background:#f7f9ff;box-shadow:0 5px 15px rgba(42,92,230,.08)}.mission-milestones .milestone.unlocked:not(.current) .milestone-copy{border-color:#d7eee3}.mission-milestones .milestone-copy small{margin:0;font-size:9px}.mission-milestones .milestone-copy b{font-size:12px;line-height:1.35}.mission-milestones .milestone-copy em{font-size:10px}.mission-milestones .milestone-reward{margin-top:3px;font-size:9px;line-height:1.4;flex-wrap:wrap}.mission-milestones .milestone-connector{display:none}}
+
+/* Dashboard calendar: monthly totals and event calendar */
+.dashboard-layout .section-kicker,.dashboard-layout .eyebrow{display:none}
+.dashboard-calendar{width:100%;max-width:none;margin:14px 0 20px;padding:18px;border-radius:20px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.calendar-summary{display:grid;grid-template-columns:minmax(145px,1.1fr) repeat(3,minmax(0,1fr)) auto;align-items:center;gap:10px;margin-bottom:15px}
+.calendar-summary>div:first-child,.calendar-summary-amount{min-width:0;display:flex;flex-direction:column;gap:5px}
+.calendar-summary>div:first-child>span,.calendar-summary-amount>span{font-size:10px;color:var(--muted);font-weight:650}
+.calendar-summary>div:first-child>b{font:800 17px 'Plus Jakarta Sans',sans-serif;text-transform:capitalize}
+.calendar-summary-amount{padding:10px 12px;border-radius:13px;background:var(--canvas);border:1px solid var(--line)}
+.calendar-summary-amount>b{font:800 clamp(12px,1.2vw,16px) 'Plus Jakarta Sans',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.calendar-summary-amount.income>b{color:#25835d}.calendar-summary-amount.expense>b{color:#ca6370}.calendar-summary-amount.bill>b{color:#b47a23}
+.calendar-nav{display:flex;gap:5px}.calendar-nav .icon-btn{width:40px;height:40px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.calendar-paper{position:relative;border:1px solid #e5eae8;border-radius:20px;padding:17px 15px 14px;background:linear-gradient(180deg,#fff,#fbfdfc);box-shadow:0 8px 18px rgba(31,54,48,.06)}
+.calendar-paper:before{content:"";position:absolute;left:15px;right:15px;top:-9px;height:12px;background:radial-gradient(ellipse at center,#a9b2ae 0 3px,transparent 4px) 0 0/48px 12px repeat-x;opacity:.8}
+.calendar-weekdays,.calendar-card-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.calendar-weekdays{margin-bottom:5px}.calendar-weekdays>b{text-align:center;padding:8px 0;color:var(--muted);font-size:11px;font-weight:700}
+.calendar-card-grid{margin:0}.calendar-card-grid .calendar-blank{min-height:74px}
+.calendar-day-card{min-height:74px!important;aspect-ratio:auto!important;padding:7px 3px 5px!important;border:1px solid transparent!important;border-radius:12px!important;background:transparent!important;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;color:var(--ink)!important;position:relative;transition:background .18s,border-color .18s,box-shadow .18s}
+.calendar-day-card:hover{background:var(--canvas)!important;border-color:var(--line)!important;transform:none;box-shadow:none}.calendar-day-card.today:not(.selected){border-color:#bac8c2!important}.calendar-day-card.selected{background:#f0f5f3!important;border:1.5px solid #9ab5aa!important;box-shadow:0 3px 9px rgba(63,113,90,.09)}
+.calendar-day-number{font-size:12px;line-height:1.2}.calendar-day-meta{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px}.calendar-primary-brand{width:30px;height:30px;border-radius:9px}.calendar-primary-brand .brand-logo{width:28px!important;height:28px!important}.calendar-primary-brand .brand-logo img{width:24px;height:24px}.calendar-event-kind{font-size:8px}.calendar-event-kind.bill{color:#b47a23}.calendar-extra{right:-3px;top:-4px;font-size:8px}.calendar-no-event{margin-top:8px;color:transparent;font-size:7px}
+.calendar-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px!important}.calendar-legend>span{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--muted)}.calendar-legend i{width:8px;height:8px;border-radius:50%}.calendar-legend .income-dot{background:#348d67}.calendar-legend .expense-dot{background:#d36b78}.calendar-legend .installment-dot{background:#d49a42}
+.selected-day{margin-top:14px;padding-top:13px}.selected-day>b{font-size:12px}.selected-day p{font-size:11px}.calendar-events{display:grid;gap:7px;margin-top:9px}.calendar-events>div{grid-template-columns:30px minmax(0,1fr) auto;min-height:42px}.calendar-events>div.income{border-left:3px solid #368e67}.calendar-events>div.expense{border-left:3px solid #d36b78}.calendar-events>div.bill{border-left:3px solid #d49a42}
+/* Physical wallet cards */
+.wallet-grid:has(.physical-wallet-card){grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.physical-wallet-card{position:relative;isolation:isolate;aspect-ratio:1.586;min-height:220px;overflow:visible;border:0!important;border-radius:21px!important;padding:20px!important;color:#fff!important;box-shadow:0 18px 30px rgba(16,27,45,.18)!important;background:linear-gradient(135deg,#142f5c,#2466bb)!important}
+.physical-wallet-card:before,.physical-wallet-card:after{content:"";position:absolute;z-index:-1;inset:7px 4px -6px;border-radius:21px;background:inherit;filter:brightness(.74);opacity:.34;transform:rotate(2deg)}.physical-wallet-card:after{inset:3px 2px -3px;filter:brightness(.88);opacity:.5;transform:rotate(-1deg)}
+.physical-wallet-card.card-tone-1{background:linear-gradient(135deg,#174a44,#1b8975)!important}.physical-wallet-card.card-tone-2{background:linear-gradient(135deg,#3b246b,#7656c3)!important}.physical-wallet-card.card-tone-3{background:linear-gradient(135deg,#573415,#bf7b32)!important}
+.physical-wallet-card:focus-within{outline:3px solid #8eAAF055;outline-offset:4px}.physical-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.physical-card-type{font-size:10px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.78)}.physical-wallet-card .brand-logo{width:58px!important;height:38px!important;border-radius:9px;background:rgba(255,255,255,.96);padding:4px}.physical-card-chip{display:block;width:35px;height:27px;margin-top:13px;border-radius:7px;border:1px solid #ffffff78;background:linear-gradient(135deg,#f4dfa4,#b68d48 48%,#ebdba5);box-shadow:inset 0 0 0 2px #f6e6b5a3}
+.physical-card-number{margin-top:12px;font:600 clamp(11px,1.1vw,14px) 'DM Sans',sans-serif;letter-spacing:.12em;color:#fff}
+.physical-card-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:9px;margin-top:13px}.physical-card-bottom>div{display:flex;flex-direction:column;gap:3px;min-width:0}.physical-card-bottom small{color:#ffffffb8;font-size:9px}.physical-card-bottom b{font:800 clamp(14px,1.35vw,19px) 'Plus Jakarta Sans',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.physical-card-wave{font-size:23px;line-height:1;letter-spacing:-8px;transform:rotate(90deg);opacity:.85}.physical-card-menu{position:absolute;right:12px;bottom:10px;display:grid;place-items:center;width:34px;height:34px;border:1px solid #ffffff4d;border-radius:50%;background:#ffffff14;color:#fff}
+/* Calm, legible night palette */
+.app.dark{--blue:#82a4ff;--blue2:#a2baff;--blue3:#c2d0ff;--ink:#edf2fb;--muted:#a7b4c9;--line:#344158;--surface:#1b2638;--canvas:#111a29;--soft:#24334b;--shadow:0 10px 28px rgba(0,0,0,.2)}
+.dark .sidebar,.dark .topbar{background:#172235;border-color:#2d3b52}.dark .household,.dark .help-card{background:#202e43;border-color:#34465e}.dark .nav-item.active{background:#2a3b56;box-shadow:inset 3px 0 #91adff}.dark .balance-card{box-shadow:0 12px 30px rgba(22,70,165,.23)}.dark .panel,.dark .metric-card,.dark .calendar-panel{background:var(--surface);border-color:var(--line);box-shadow:var(--shadow)}
+.dark .calendar-paper{background:linear-gradient(180deg,#202d3b,#1b2735);border-color:#354557;box-shadow:0 8px 18px rgba(0,0,0,.2)}.dark .calendar-paper:before{background:radial-gradient(ellipse at center,#718079 0 3px,transparent 4px) 0 0/48px 12px repeat-x}.dark .calendar-day-card:hover{background:#29394d!important;border-color:#43556d!important}.dark .calendar-day-card.selected{background:#2b3f4a!important;border-color:#739b88!important}.dark .calendar-day-card.today:not(.selected){border-color:#536e63!important}.dark .calendar-summary-amount{background:#202d40;border-color:#344158}.dark .calendar-summary-amount.income>b{color:#75d3a5}.dark .calendar-summary-amount.expense>b{color:#f2919a}.dark .calendar-summary-amount.bill>b{color:#edbd6b}.dark .calendar-events>div{background:#202d40;border-color:#344158}.dark .calendar-nav .icon-btn{background:#202d40;border-color:#3a4a60;color:#eaf0fb}.dark .summary-month-control input,.dark .field,.dark .form-field input,.dark .form-field select{background:#202d40;color:var(--ink);border-color:#3a4a60}
+.dark .physical-wallet-card{box-shadow:0 18px 32px rgba(0,0,0,.35)!important}.dark .physical-wallet-card.card-tone-0{background:linear-gradient(135deg,#183660,#245795)!important}.dark .physical-wallet-card.card-tone-1{background:linear-gradient(135deg,#16453f,#1c7466)!important}.dark .physical-wallet-card.card-tone-2{background:linear-gradient(135deg,#38245d,#6347a0)!important}.dark .physical-wallet-card.card-tone-3{background:linear-gradient(135deg,#503316,#9e6428)!important}
+@media(max-width:1100px){.wallet-grid:has(.physical-wallet-card){grid-template-columns:repeat(2,minmax(0,1fr))}.calendar-summary{grid-template-columns:minmax(130px,1fr) repeat(3,minmax(0,1fr)) auto}}
+@media(max-width:760px){.dashboard-calendar{padding:13px 11px;border-radius:17px;margin:12px 0 18px}.calendar-summary{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.calendar-summary>div:first-child{grid-column:1/-1;flex-direction:row;align-items:baseline;justify-content:space-between}.calendar-summary>div:first-child>b{font-size:15px}.calendar-summary-amount{padding:9px 10px}.calendar-summary-amount>span{font-size:9px}.calendar-summary-amount>b{font-size:12px}.calendar-summary .calendar-nav{grid-column:1/-1;justify-content:flex-end}.calendar-nav .icon-btn{width:42px;height:42px}.calendar-paper{padding:14px 7px 11px;border-radius:16px}.calendar-weekdays,.calendar-card-grid{gap:2px}.calendar-weekdays>b{font-size:10px;padding:6px 0}.calendar-card-grid .calendar-blank,.calendar-day-card{min-height:62px!important}.calendar-day-card{padding:5px 1px 4px!important;gap:4px}.calendar-day-number{font-size:11px}.calendar-primary-brand{width:27px;height:27px;border-radius:8px}.calendar-primary-brand .brand-logo{width:25px!important;height:25px!important}.calendar-primary-brand .brand-logo img{width:22px;height:22px}.calendar-event-kind{font-size:7px}.calendar-no-event{display:none}.calendar-extra{right:-5px;top:-5px}.calendar-legend{gap:10px}.calendar-legend>span{font-size:9px}.calendar-events>div{grid-template-columns:28px minmax(0,1fr) auto;gap:6px;padding:8px}.calendar-events>div>span{font-size:10px}.wallet-grid:has(.physical-wallet-card){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.physical-wallet-card{min-height:168px;padding:15px!important;border-radius:17px!important}.physical-card-type{font-size:8px}.physical-wallet-card .brand-logo{width:48px!important;height:32px!important}.physical-card-chip{width:30px;height:23px;margin-top:7px}.physical-card-number{font-size:10px;margin-top:9px;letter-spacing:.06em}.physical-card-bottom{margin-top:10px}.physical-card-bottom b{font-size:13px}.physical-card-bottom small{font-size:8px}.physical-card-menu{right:8px;bottom:8px;width:29px;height:29px}}
+@media(max-width:430px){.wallet-grid:has(.physical-wallet-card){grid-template-columns:minmax(0,1fr)}.physical-wallet-card{min-height:205px;padding:18px!important}.physical-card-type{font-size:9px}.physical-card-number{font-size:12px}.physical-card-bottom b{font-size:16px}.calendar-card-grid .calendar-blank,.calendar-day-card{min-height:57px!important}.calendar-primary-brand{width:24px;height:24px}.calendar-primary-brand .brand-logo{width:22px!important;height:22px!important}.calendar-primary-brand .brand-logo img{width:20px;height:20px}.calendar-event-kind{font-size:6px}}
+@media(prefers-reduced-motion:reduce){.calendar-day-card,.physical-wallet-card{transition:none!important}}
+.dark .calendar-day-card:not(.selected){background:#202d40!important;border-color:#344158!important;color:#edf2fb!important}
+.dark .calendar-day-card.selected{background:#34538b!important;border-color:#90abff!important;color:#fff!important}
+.dark .calendar-day-card.today:not(.selected){border-color:#739b88!important}
+.app.dark .calendar-paper .calendar-day-card{appearance:none!important;background-color:#202d40!important;background-image:none!important;border:1px solid #344158!important;color:#edf2fb!important}
+.app.dark .calendar-paper .calendar-day-card.selected{background-color:#34538b!important;border-color:#90abff!important;color:#fff!important}
+/* Keep provider marks inside a dedicated column in the selected-day list. */
+.calendar-events>div{grid-template-columns:34px minmax(0,1fr) auto!important;column-gap:10px!important;row-gap:4px!important;align-items:center}
+.calendar-events>div>.brand-logo{width:28px!important;height:28px!important;min-width:28px!important;flex:none;justify-self:center}
+.calendar-events>div>span{min-width:0;line-height:1.35;overflow-wrap:anywhere}
+.calendar-events>div>strong{grid-column:auto!important;white-space:nowrap}
+
+/* Calendar refresh: restrained warm ledger, color markers instead of provider marks. */
+.dashboard-calendar{background:#fbf8f1;border-color:#ebe3d5;color:#102e20;box-shadow:0 5px 18px rgba(35,58,42,.06)}
+.calendar-summary{grid-template-columns:minmax(170px,1.2fr) repeat(3,minmax(0,1fr));gap:0;margin-bottom:0}
+.calendar-summary>div:first-child{gap:6px}
+.calendar-summary>div:first-child>b{font-size:20px;color:#0d2f20}
+.calendar-summary-amount{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:4px 7px;min-height:70px;padding:9px 13px;border:0;border-left:1px solid #e3dacb;border-radius:0;background:transparent}
+.calendar-summary-amount>svg{grid-column:1;grid-row:1;color:currentColor}
+.calendar-summary-amount>span{grid-column:2;grid-row:1;color:#465147;font-size:12px}
+.calendar-summary-amount>b{grid-column:1/-1;grid-row:2;font-size:clamp(14px,1.2vw,18px);color:#0d2f20;overflow:visible}
+.calendar-summary-amount.income{color:#155d31}.calendar-summary-amount.expense{color:#c1372e}.calendar-summary-amount.bill{color:#a86a00}
+.calendar-summary-amount.income>b{color:#155d31}.calendar-summary-amount.expense>b{color:#ae2f27}.calendar-summary-amount.bill>b{color:#9e6300}
+.dashboard-calendar>.calendar-nav{display:flex;justify-content:space-between;margin:12px 0 3px}
+.dashboard-calendar>.calendar-nav .icon-btn{width:44px;height:44px;border-radius:12px;border-color:#ded4c4;background:transparent;color:#183425}
+.dashboard-calendar .calendar-paper{padding:2px 0 0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.dashboard-calendar .calendar-paper:before{display:none}
+.dashboard-calendar .calendar-weekdays,.dashboard-calendar .calendar-card-grid{gap:5px}
+.dashboard-calendar .calendar-weekdays{margin:5px 0 7px}
+.dashboard-calendar .calendar-weekdays>b{font-size:11px;color:#5b665e;padding:4px 0}
+.dashboard-calendar .calendar-card-grid .calendar-blank{min-height:72px}
+.dashboard-calendar .calendar-day-card{min-height:72px!important;padding:9px 3px 6px!important;border:1px solid #e4dccf!important;border-radius:14px!important;background:transparent!important;color:#123321!important;align-items:center;justify-content:flex-start;gap:6px;box-shadow:none!important}
+.dashboard-calendar .calendar-day-card:hover{background:#f4efe5!important;border-color:#cfc3b0!important}
+.dashboard-calendar .calendar-day-number{font-size:15px;font-weight:750}
+.dashboard-calendar .calendar-day-card.selected{background:#185b38!important;border-color:#185b38!important;color:#fff!important}
+.dashboard-calendar .calendar-day-card.today:not(.selected){border-color:#6b9a7c!important}
+.calendar-day-markers{display:flex;align-items:center;justify-content:center;gap:4px;min-height:9px;margin-top:auto}
+.calendar-day-markers i{display:block;width:8px;height:8px;border-radius:50%}
+.dashboard-calendar .calendar-legend{gap:20px;margin-top:16px!important}
+.dashboard-calendar .calendar-legend>span{gap:8px;font-size:12px;color:#465147}
+.dashboard-calendar .calendar-legend i{width:10px;height:10px}
+.dashboard-calendar .calendar-legend .income-dot{background:#299653}.dashboard-calendar .calendar-legend .expense-dot{background:#df544b}.dashboard-calendar .calendar-legend .installment-dot{background:#d88d10}
+.selected-day{margin-top:18px;padding-top:17px;border-top:1px solid #e4dccf}
+.selected-day-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.selected-day-heading>b{font:800 18px 'Plus Jakarta Sans',sans-serif;color:#123321}
+.selected-day-heading>span{flex:none;padding:8px 11px;border-radius:11px;background:#e7efff;color:#1e5ec1;font-size:12px;font-weight:700}
+.dashboard-calendar .calendar-events{gap:0;margin-top:12px}
+.dashboard-calendar .calendar-events>div{grid-template-columns:40px minmax(0,1fr) auto!important;column-gap:12px!important;min-height:62px;padding:10px 2px;border:0!important;border-bottom:1px solid #e4dccf;border-radius:0!important;background:transparent!important}
+.dashboard-calendar .calendar-events>div:last-child{border-bottom:0}
+.calendar-event-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:12px}
+.calendar-event-icon.income{background:#e3f0e2;color:#176b36}.calendar-event-icon.expense{background:#fbe2dc;color:#c43931}.calendar-event-icon.bill{background:#f8edcf;color:#9e6300}
+.calendar-event-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.calendar-event-copy>b{font-size:14px;line-height:1.3;color:#142e21}
+.calendar-event-copy>small{font-size:11px;color:#5e675f;line-height:1.35}
+.dashboard-calendar .calendar-events>div>strong{font-size:14px;color:#155d31}
+.dashboard-calendar .calendar-events>div.expense>strong{color:#ae2f27}.dashboard-calendar .calendar-events>div.bill>strong{color:#9e6300}
+.dashboard-calendar .selected-day>p{margin:12px 0 2px;color:#69746b;font-size:12px}
+.app.dark .dashboard-calendar{background:#1b2638;border-color:#344158;color:#edf2fb}
+.app.dark .calendar-summary>div:first-child>b,.app.dark .selected-day-heading>b,.app.dark .calendar-event-copy>b{color:#edf2fb}
+.app.dark .calendar-summary-amount{border-left-color:#3c4b60}.app.dark .calendar-summary-amount>span,.app.dark .dashboard-calendar .calendar-legend>span{color:#b4c0d1}
+.app.dark .calendar-summary-amount.income>b{color:#80d6a4}.app.dark .calendar-summary-amount.expense>b{color:#f18f89}.app.dark .calendar-summary-amount.bill>b{color:#edbd6b}
+.app.dark .dashboard-calendar>.calendar-nav .icon-btn{border-color:#405068;color:#e8eef7}
+.app.dark .dashboard-calendar .calendar-day-card{background:transparent!important;border-color:#3b4a60!important;color:#edf2fb!important}
+.app.dark .dashboard-calendar .calendar-day-card:hover{background:#26354a!important;border-color:#52667d!important}
+.app.dark .dashboard-calendar .calendar-day-card.selected{background:#1b6642!important;border-color:#1b6642!important;color:#fff!important}
+.app.dark .dashboard-calendar .calendar-day-card.today:not(.selected){border-color:#79aa8b!important}
+.app.dark .selected-day{border-top-color:#3b4a60}.app.dark .dashboard-calendar .calendar-events>div{border-bottom-color:#3b4a60!important}
+.app.dark .calendar-event-copy>small,.app.dark .dashboard-calendar .selected-day>p{color:#b4c0d1}
+.app.dark .calendar-event-icon.income{background:#203d37;color:#80d6a4}.app.dark .calendar-event-icon.expense{background:#482e3a;color:#f18f89}.app.dark .calendar-event-icon.bill{background:#483b2c;color:#edbd6b}
+@media(max-width:760px){
+ .dashboard-calendar{padding:17px 14px;margin:12px 0 18px;border-radius:18px}
+ .calendar-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+ .calendar-summary>div:first-child{grid-column:1/-1;flex-direction:row;align-items:baseline;justify-content:space-between;padding:0 1px 10px}
+ .calendar-summary>div:first-child>span{font-size:12px}.calendar-summary>div:first-child>b{font-size:18px}
+ .calendar-summary-amount{min-height:73px;grid-template-columns:1fr;grid-template-rows:20px auto auto;gap:2px;padding:8px 7px 7px}
+ .calendar-summary-amount:first-of-type{border-left:0;padding-left:1px}
+ .calendar-summary-amount>svg{grid-column:1;grid-row:1;width:17px;height:17px}
+ .calendar-summary-amount>span{grid-column:1;grid-row:2;font-size:10px;white-space:normal;line-height:1.15}
+ .calendar-summary-amount>b{grid-column:1;grid-row:3;font-size:clamp(11px,3.5vw,14px);white-space:nowrap;overflow:visible}
+ .dashboard-calendar>.calendar-nav{margin:12px 0 5px}
+ .dashboard-calendar>.calendar-nav .icon-btn{width:44px;height:44px}
+ .dashboard-calendar .calendar-paper{padding:0}
+ .dashboard-calendar .calendar-weekdays,.dashboard-calendar .calendar-card-grid{gap:4px}
+ .dashboard-calendar .calendar-weekdays{margin:2px 0 7px}
+ .dashboard-calendar .calendar-weekdays>b{font-size:10px;padding:4px 0}
+ .dashboard-calendar .calendar-card-grid .calendar-blank,.dashboard-calendar .calendar-day-card{min-height:clamp(48px,14vw,58px)!important}
+ .dashboard-calendar .calendar-day-card{padding:7px 1px 5px!important;border-radius:11px!important;gap:3px}
+ .dashboard-calendar .calendar-day-number{font-size:clamp(12px,3.7vw,15px)}
+ .calendar-day-markers{gap:3px;min-height:8px}.calendar-day-markers i{width:7px;height:7px}
+ .dashboard-calendar .calendar-legend{gap:14px;margin-top:13px!important}
+ .dashboard-calendar .calendar-legend>span{gap:6px;font-size:10px}
+ .dashboard-calendar .calendar-legend i{width:8px;height:8px}
+ .selected-day{margin-top:15px;padding-top:14px}
+ .selected-day-heading>b{font-size:15px}.selected-day-heading>span{padding:7px 9px;font-size:10px}
+ .dashboard-calendar .calendar-events{margin-top:9px}
+ .dashboard-calendar .calendar-events>div{grid-template-columns:36px minmax(0,1fr) auto!important;column-gap:9px!important;min-height:57px;padding:9px 0}
+ .calendar-event-icon{width:36px;height:36px;border-radius:11px}
+ .calendar-event-copy>b{font-size:12px}.calendar-event-copy>small{font-size:10px}
+ .dashboard-calendar .calendar-events>div>strong{font-size:12px}
+}
+@media(max-width:370px){
+ .dashboard-calendar{padding:15px 10px}
+ .calendar-summary-amount{padding-right:4px;padding-left:4px}
+ .calendar-summary-amount>b{font-size:10px}
+ .dashboard-calendar .calendar-weekdays,.dashboard-calendar .calendar-card-grid{gap:3px}
+ .dashboard-calendar .calendar-day-card{border-radius:9px!important}
+ .dashboard-calendar .calendar-legend{gap:10px}
+ .dashboard-calendar .calendar-legend>span{font-size:9px}
+}
+/* White frost palette requested for the calendar. */
+.dashboard-calendar{background:#f7faff;border-color:#e2eaf5;box-shadow:0 5px 18px rgba(43,82,145,.07)}
+.dashboard-calendar .calendar-paper{background:transparent}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card{background:#fff!important;background-image:none!important;border-color:#e4ebf4!important;color:#182d46!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card:hover{background:#f4f8ff!important;border-color:#cbd9ec!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card.selected{background:#e8f0ff!important;background-image:none!important;border:1.5px solid #7fa4f7!important;color:#174da9!important;box-shadow:none!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card.today:not(.selected){border-color:#b8c9e3!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers{position:static;display:flex;align-items:center;justify-content:center;gap:4px;min-height:9px;margin-top:auto}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers i{position:static!important;left:auto!important;bottom:auto!important;display:block;flex:none;width:8px!important;height:8px!important;border-radius:50%;background:#299653}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers .income-dot{background:#299653!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers .expense-dot{background:#df544b!important}
+.dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers .installment-dot{background:#d88d10!important}
+@media(max-width:760px){
+ .dashboard-calendar .calendar-grid.calendar-card-grid button.calendar-day-card .calendar-day-markers i{width:7px!important;height:7px!important}
+ .dashboard-calendar .calendar-summary-amount.income{border-left:0;padding-left:1px}
+}
+@media(max-width:760px){.calendar-events>div{grid-template-columns:34px minmax(0,1fr) auto!important;column-gap:9px!important;padding:8px 9px}}
+@media(max-width:390px){.calendar-events>div{grid-template-columns:32px minmax(0,1fr) auto!important;column-gap:8px!important}.calendar-events>div>.brand-logo{width:26px!important;height:26px!important;min-width:26px!important}}
+/* Notification inbox popover */
+.notification-wrap{position:relative;flex:none}
+.notification-panel{position:absolute;z-index:40;top:calc(100% + 12px);right:-48px;width:min(370px,calc(100vw - 24px));max-height:min(72vh,590px);overflow:auto;padding:15px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink);box-shadow:0 20px 55px rgba(18,35,67,.2);overscroll-behavior:contain}
+.notification-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.notification-panel-head>div{display:flex;flex-direction:column;gap:3px}.notification-panel-head b{font:800 15px 'Plus Jakarta Sans',sans-serif}.notification-panel-head small{font-size:10px;color:var(--muted)}.notification-panel-head .icon-btn{width:34px;height:34px;flex:none}
+.notification-group{padding-top:12px}.notification-group h3{margin:0 0 7px;font-size:10px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.notification-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:9px;padding:9px 8px;border-radius:12px}.notification-item+.notification-item{margin-top:3px}.notification-item:hover{background:var(--canvas)}
+.notification-item-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#edf3ff;color:#3766d6}.notification-item.income .notification-item-icon{background:#e9f7f0;color:#27835b}.notification-item.expense .notification-item-icon{background:#fff0f0;color:#cc6370}.notification-item.mission .notification-item-icon{background:#f0edff;color:#755ac2}.notification-item.bill .notification-item-icon{background:#fff4e2;color:#ad7521}
+.notification-item-copy{display:flex;flex-direction:column;gap:3px;min-width:0}.notification-item-copy b{font-size:10px;line-height:1.35}.notification-item-copy small,.notification-item-copy time{font-size:9px;color:var(--muted);line-height:1.35}.notification-item>strong{font-size:10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.notification-empty{display:flex;flex-direction:column;align-items:center;text-align:center;padding:27px 10px 21px;gap:6px}.notification-empty>span{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--soft);color:var(--blue)}.notification-empty b{font-size:11px}.notification-empty small{max-width:225px;color:var(--muted);font-size:9px;line-height:1.5}
+.notification-history-link{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:42px;margin-top:10px;border:1px solid var(--line);border-radius:11px;background:var(--canvas);color:var(--blue);font-size:10px;font-weight:800}.notification-history-link:hover{border-color:#b8cafa}
+.dark .notification-panel{border-color:#344158;background:#1b2638;box-shadow:0 22px 60px rgba(0,0,0,.4)}.dark .notification-item:hover{background:#202d40}.dark .notification-item-icon{background:#263957;color:#a9c2ff}.dark .notification-item.income .notification-item-icon{background:#203d37;color:#75d3a5}.dark .notification-item.expense .notification-item-icon{background:#482e3a;color:#f2919a}.dark .notification-item.mission .notification-item-icon{background:#352e53;color:#c1adff}.dark .notification-item.bill .notification-item-icon{background:#483b2c;color:#edbd6b}.dark .notification-history-link{background:#202d40;border-color:#344158}
+@media(max-width:760px){.notification-panel{top:calc(100% + 10px);right:-42px;width:min(360px,calc(100vw - 24px));max-height:min(76vh,620px);padding:13px;border-radius:16px}.notification-item{grid-template-columns:32px minmax(0,1fr) auto;gap:8px;padding:9px 6px}.notification-item>strong{font-size:9px}}
+@media(max-width:390px){.notification-panel{right:-38px;width:calc(100vw - 20px);padding:11px}.notification-item{grid-template-columns:30px minmax(0,1fr);gap:8px}.notification-item>strong{grid-column:2;margin-top:-2px}}
+/* Center the phone inbox and hide its scrollbar while preserving touch scroll. */
+.notification-panel{scrollbar-width:none;-ms-overflow-style:none}
+.notification-panel::-webkit-scrollbar{display:none;width:0;height:0}
+.notification-item{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+@media(max-width:760px){.notification-panel{position:fixed;top:calc(env(safe-area-inset-top,0px) + 72px);left:50%;right:auto;transform:translateX(-50%);width:min(420px,calc(100vw - 24px));max-height:calc(100dvh - env(safe-area-inset-top,0px) - 88px);overflow-y:auto;overflow-x:hidden}}

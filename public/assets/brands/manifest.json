@@ -1,0 +1,99 @@
+{
+  "version": "0.8",
+  "brand_logo_assets": [
+    {
+      "group": "bank",
+      "items": [
+        "BCA",
+        "BNI",
+        "BRI",
+        "Jago",
+        "Mandiri",
+        "CIMB Niaga",
+        "Superbank",
+        "SeaBank"
+      ]
+    },
+    {
+      "group": "e-wallet",
+      "items": [
+        "ShopeePay",
+        "OVO",
+        "GoPay",
+        "DANA"
+      ]
+    },
+    {
+      "group": "marketplace-and-services",
+      "items": [
+        "Tokopedia",
+        "Shopee",
+        "TikTok Shop",
+        "Blibli",
+        "tiket.com",
+        "Traveloka",
+        "Agoda"
+      ]
+    },
+    {
+      "group": "subscriptions",
+      "items": [
+        "ChatGPT",
+        "Spotify",
+        "Netflix",
+        "Vidio"
+      ]
+    },
+    {
+      "group": "installments",
+      "items": [
+        "Kredivo",
+        "Shopee PayLater",
+        "Indodana",
+        "TikTok PayLater",
+        "Home Credit",
+        "BCA Finance",
+        "BRI Finance",
+        "Adira Finance",
+        "Akulaku"
+      ]
+    },
+    {
+      "group": "expense-categories",
+      "items": [
+        "Belanja rumah",
+        "Makan & minum",
+        "Transportasi",
+        "Tagihan",
+        "Hiburan",
+        "Kesehatan",
+        "Pendidikan",
+        "Cicilan",
+        "Lainnya"
+      ]
+    }
+  ],
+  "logo_policy": "Brand logos are fetched as real SVG artwork from idn-finlogos 2.5.0 into this local folder by npm run assets:sync. Unsupported providers use a neutral text fallback, not an invented brand mark.",
+  "adventure_assets": {
+    "backgrounds": [
+      "adventure/backgrounds/budget-blue.webp",
+      "adventure/backgrounds/savings-green.webp",
+      "adventure/backgrounds/installment-gold.webp"
+    ],
+    "markers": [
+      "adventure/markers/start-sign.svg",
+      "adventure/markers/finish-flag.svg",
+      "adventure/markers/checkpoint-done.svg",
+      "adventure/markers/checkpoint-active.svg",
+      "adventure/markers/checkpoint-pending.svg"
+    ],
+    "animation": "Dashboard entry animates the progress trail and paired Rio-Dela character from START to the saved progress; then the pair stops in the appropriate expression."
+  },
+  "brand_asset_sources": {
+    "library": "idn-finlogos",
+    "version": "2.5.0",
+    "cdn": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/icons/<slug>.svg",
+    "repository": "https://github.com/hafidznoor/idn-finlogos",
+    "license": "CC BY-NC 4.0 for artwork (non-commercial); trademarks remain property of their respective owners."
+  }
+}

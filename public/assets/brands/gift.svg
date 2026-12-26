@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="BONUS">
+<rect x="3" y="3" width="90" height="90" rx="25" fill="#ffffff"/>
+<rect x="7" y="7" width="82" height="82" rx="22" fill="#E9A63A" opacity=".10"/>
+<circle cx="48" cy="39" r="23" fill="#E9A63A"/>
+<text x="48" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#ffffff">BONUS</text>
+<path d="M25 72h46" stroke="#E9A63A" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>
